@@ -1,0 +1,4434 @@
+1
+00:00:45,754 --> 00:00:49,966
+<font color="white">BON APPÉTIT, YOUR MAJESTY</font><font color="white"></font>
+
+2
+00:00:50,717 --> 00:00:51,926
+<font color="white">Who goes there?</font><font color="white"></font>
+
+3
+00:01:05,815 --> 00:01:07,817
+<font color="white"><i>Is this a revolt?</i></font><font color="white"></font>
+
+4
+00:01:08,401 --> 00:01:09,569
+<font color="white"><i>What about His Majesty?</i></font><font color="white"></font>
+
+5
+00:01:09,652 --> 00:01:11,321
+<font color="white"><i>What happened to him?</i></font><font color="white"></font>
+
+6
+00:01:11,404 --> 00:01:13,239
+{\an8}<font color="white">YI HEON</font><font color="white">
+<font color="white">KING OF JOSEON</font><font color="white"></font></font>
+
+7
+00:01:13,823 --> 00:01:16,743
+<font color="white"><i>Your Majesty,</i></font><font color="white">
+<font color="white"><i>you must get out of here immediately!</i></font></font><font color="white"></font>
+
+8
+00:01:17,368 --> 00:01:18,828
+<font color="white"><i>Your Majesty!</i></font><font color="white"></font>
+
+9
+00:01:38,014 --> 00:01:38,973
+<font color="white">Who are you?</font><font color="white"></font>
+
+10
+00:01:39,057 --> 00:01:42,018
+<font color="white">Can you not tell? We are jesters!</font><font color="white"></font>
+
+11
+00:01:42,644 --> 00:01:43,520
+<font color="white">Drop your sword!</font><font color="white"></font>
+
+12
+00:01:50,985 --> 00:01:52,862
+<font color="white">Cook Yeon, we must go right now.</font><font color="white"></font>
+
+13
+00:02:13,842 --> 00:02:14,676
+<font color="white"><i>Cook Yeon.</i></font><font color="white"></font>
+
+14
+00:02:15,176 --> 00:02:17,762
+<font color="white"><i>You, above all, must be safe.</i></font><font color="white"></font>
+
+15
+00:02:29,482 --> 00:02:31,025
+{\an8}<font color="white"><i>The purge hasn't even happened.</i></font><font color="white"></font>
+
+16
+00:02:31,609 --> 00:02:33,027
+{\an8}<font color="white"><i>What's happening?</i></font><font color="white"></font>
+
+17
+00:02:35,530 --> 00:02:36,865
+{\an8}<font color="white">Tell me, Gong-gil.</font><font color="white"></font>
+
+18
+00:02:36,948 --> 00:02:39,742
+{\an8}<font color="white">I saw the guards wearing red headbands.</font><font color="white"></font>
+
+19
+00:02:40,743 --> 00:02:41,703
+{\an8}<font color="white">Is this…</font><font color="white"></font>
+
+20
+00:02:42,579 --> 00:02:43,538
+{\an8}<font color="white">It is treason.</font><font color="white"></font>
+
+21
+00:02:44,455 --> 00:02:45,415
+{\an8}<font color="white">Treason?</font><font color="white"></font>
+
+22
+00:02:47,292 --> 00:02:48,376
+{\an8}<font color="white">Who's leading it?</font><font color="white"></font>
+
+23
+00:02:49,335 --> 00:02:51,296
+{\an8}<font color="white">Grand Prince Jesan and his followers.</font><font color="white"></font>
+
+24
+00:02:51,379 --> 00:02:53,923
+{\an8}<font color="white">They already killed Im Seo-hong,</font><font color="white">
+<font color="white">the Second Minister of Works.</font><font color="white"></font></font>
+
+25
+00:02:54,507 --> 00:02:55,925
+{\an8}<font color="white">They were targeting you next.</font><font color="white"></font>
+
+26
+00:02:56,009 --> 00:02:57,302
+{\an8}<font color="white">That is why I hurriedly got you out.</font><font color="white"></font>
+
+27
+00:02:57,886 --> 00:02:58,761
+{\an8}<font color="white">Me?</font><font color="white"></font>
+
+28
+00:03:00,138 --> 00:03:02,390
+{\an8}<font color="white">What about His Majesty? Where is he?</font><font color="white"></font>
+
+29
+00:03:03,474 --> 00:03:04,517
+<font color="white">I do not know yet.</font><font color="white"></font>
+
+30
+00:03:04,601 --> 00:03:07,478
+<font color="white">The best you can do now is hide.</font><font color="white"></font>
+
+31
+00:03:07,562 --> 00:03:09,230
+<font color="white">What are you saying?</font><font color="white"></font>
+
+32
+00:03:09,314 --> 00:03:10,857
+<font color="white">I must see His Majesty right now.</font><font color="white"></font>
+
+33
+00:03:12,317 --> 00:03:14,319
+<font color="white">Did you not hear me say</font><font color="white">
+<font color="white">they are after you?</font><font color="white"></font></font>
+
+34
+00:03:15,528 --> 00:03:17,030
+<font color="white">Are you that worried about him?</font><font color="white"></font>
+
+35
+00:03:17,614 --> 00:03:18,656
+<font color="white">Yes.</font><font color="white"></font>
+
+36
+00:03:18,740 --> 00:03:20,617
+<font color="white">I guess you're not.</font><font color="white"></font>
+
+37
+00:03:22,327 --> 00:03:25,079
+<font color="white">What if you go back and they capture you?</font><font color="white"></font>
+
+38
+00:03:26,539 --> 00:03:27,665
+<font color="white">Do you not see it?</font><font color="white"></font>
+
+39
+00:03:28,249 --> 00:03:30,209
+<font color="white">You must stay alive.</font><font color="white"></font>
+
+40
+00:03:30,293 --> 00:03:31,878
+<font color="white">That is the way to help His Majesty.</font><font color="white"></font>
+
+41
+00:03:39,844 --> 00:03:42,513
+<font color="white">His Majesty tried so hard</font><font color="white">
+<font color="white">to restrain himself.</font><font color="white"></font></font>
+
+42
+00:03:43,556 --> 00:03:45,225
+<font color="white">How could this happen?</font><font color="white"></font>
+
+43
+00:03:56,903 --> 00:03:59,614
+<font color="white">It is rather odd that Her Royal Highness</font><font color="white">
+<font color="white">summoned us at this hour.</font><font color="white"></font></font>
+
+44
+00:03:59,697 --> 00:04:02,909
+<font color="white">Do you think</font><font color="white">
+<font color="white">she heard about our gathering?</font><font color="white"></font></font>
+
+45
+00:04:03,660 --> 00:04:07,580
+{\an8}<font color="white">I believe she has finally</font><font color="white">
+<font color="white">made up her mind.</font><font color="white"></font></font>
+
+46
+00:04:07,664 --> 00:04:10,291
+{\an8}<font color="white">She did witness</font><font color="white">
+<font color="white">His Majesty's madness unleash after all.</font><font color="white"></font></font>
+
+47
+00:04:11,251 --> 00:04:12,835
+<font color="white">We will see soon enough.</font><font color="white"></font>
+
+48
+00:04:13,336 --> 00:04:14,420
+<font color="white">Let us hurry.</font><font color="white"></font>
+
+49
+00:04:14,504 --> 00:04:15,421
+<font color="white">-Yes, my lord.</font><font color="white">
+<font color="white">-Yes, my lord.</font><font color="white"></font></font>
+
+50
+00:04:21,719 --> 00:04:24,722
+<font color="white">Your Highness, what are you doing here?</font><font color="white"></font>
+
+51
+00:04:24,806 --> 00:04:27,100
+<font color="white">And for what reason</font><font color="white">
+<font color="white">are you holding a sword?</font><font color="white"></font></font>
+
+52
+00:04:27,809 --> 00:04:30,144
+<font color="white">I am here to uphold a royal command.</font><font color="white"></font>
+
+53
+00:04:30,228 --> 00:04:32,021
+<font color="white">A royal command?</font><font color="white"></font>
+
+54
+00:04:32,105 --> 00:04:33,106
+<font color="white">The command</font><font color="white"></font>
+
+55
+00:04:33,940 --> 00:04:37,318
+<font color="white">to eliminate the treacherous</font><font color="white">
+<font color="white">Han family, who, reveled in power,</font><font color="white"></font></font>
+
+56
+00:04:37,944 --> 00:04:41,656
+<font color="white">manipulated the nation from the shadows.</font><font color="white"></font>
+
+57
+00:04:42,407 --> 00:04:43,408
+<font color="white">Then it was not</font><font color="white"></font>
+
+58
+00:04:44,450 --> 00:04:47,495
+<font color="white">Her Royal Highness who summoned us?</font><font color="white"></font>
+
+59
+00:04:49,747 --> 00:04:50,957
+<font color="white">How dare you!</font><font color="white"></font>
+
+60
+00:04:51,040 --> 00:04:53,334
+<font color="white">Do you not fear the heavens?</font><font color="white"></font>
+
+61
+00:04:53,418 --> 00:04:54,544
+<font color="white">The heavens?</font><font color="white"></font>
+
+62
+00:04:57,130 --> 00:04:58,589
+<font color="white">The heavens, you say?</font><font color="white"></font>
+
+63
+00:05:09,350 --> 00:05:10,601
+<font color="white">Do not worry.</font><font color="white"></font>
+
+64
+00:05:11,185 --> 00:05:14,230
+<font color="white">For your death will go down as the doing</font><font color="white"></font>
+
+65
+00:05:14,314 --> 00:05:17,358
+<font color="white">of the current king, the tyrant.</font><font color="white"></font>
+
+66
+00:05:17,442 --> 00:05:18,901
+<font color="white">What?</font><font color="white"></font>
+
+67
+00:05:30,330 --> 00:05:31,205
+<font color="white">Do not shut the gate!</font><font color="white"></font>
+
+68
+00:05:31,289 --> 00:05:33,207
+<font color="white">May you rest in peace.</font><font color="white"></font>
+
+69
+00:05:36,169 --> 00:05:40,381
+<font color="white">-No!</font><font color="white">
+<font color="white">-Do not shut the gate! Let us out!</font><font color="white"></font></font>
+
+70
+00:05:41,007 --> 00:05:44,177
+<font color="white">Mother, I am so afraid.</font><font color="white"></font>
+
+71
+00:05:44,260 --> 00:05:45,553
+<font color="white">It is all right.</font><font color="white"></font>
+
+72
+00:05:45,636 --> 00:05:46,721
+{\an8}<font color="white">It will be all right.</font><font color="white"></font>
+
+73
+00:05:46,804 --> 00:05:48,014
+{\an8}<font color="white">GRAND PRINCE JINMYEONG</font><font color="white">
+<font color="white">YI HEON'S HALF BROTHER</font><font color="white"></font></font>
+
+74
+00:05:48,097 --> 00:05:49,307
+{\an8}<font color="white">QUEEN DOWAGER JAHYEON</font><font color="white">
+<font color="white">YI HEON'S STEPMOTHER</font><font color="white"></font></font>
+
+75
+00:06:13,081 --> 00:06:14,207
+<font color="white">Grand Prince Jesan.</font><font color="white"></font>
+
+76
+00:06:22,632 --> 00:06:23,758
+<font color="white">Your Royal Highness.</font><font color="white"></font>
+
+77
+00:06:24,258 --> 00:06:26,385
+<font color="white">A disaster has befallen us.</font><font color="white"></font>
+
+78
+00:06:27,678 --> 00:06:29,597
+<font color="white">That is why I came to you in haste.</font><font color="white"></font>
+
+79
+00:06:29,680 --> 00:06:31,015
+<font color="white">What is this disaster you speak of?</font><font color="white"></font>
+
+80
+00:06:31,099 --> 00:06:32,767
+<font color="white">Brace yourself for the news.</font><font color="white"></font>
+
+81
+00:06:32,850 --> 00:06:34,852
+<font color="white">His Majesty lost his mind</font><font color="white"></font>
+
+82
+00:06:34,936 --> 00:06:37,688
+<font color="white">and murdered the Grand Royal Queen Dowager</font><font color="white"></font>
+
+83
+00:06:37,772 --> 00:06:41,150
+<font color="white">and slaughtered</font><font color="white">
+<font color="white">all the court officials indiscriminately.</font><font color="white"></font></font>
+
+84
+00:06:41,734 --> 00:06:42,568
+<font color="white">Then</font><font color="white"></font>
+
+85
+00:06:43,444 --> 00:06:45,113
+<font color="white">are you saying Her Royal Highness…</font><font color="white"></font>
+
+86
+00:06:46,739 --> 00:06:48,116
+{\an8}<font color="white">has passed away?</font><font color="white"></font>
+
+87
+00:06:48,950 --> 00:06:51,119
+{\an8}<font color="white">I reached her too late.</font><font color="white"></font>
+
+88
+00:06:51,702 --> 00:06:55,206
+<font color="white">And so I hurriedly gathered</font><font color="white">
+<font color="white">the officials of the Sarim faction</font><font color="white"></font></font>
+
+89
+00:06:55,289 --> 00:06:58,376
+<font color="white">and entered the palace,</font><font color="white">
+<font color="white">risking discourtesy,</font><font color="white"></font></font>
+
+90
+00:06:58,459 --> 00:07:01,921
+<font color="white">to protect Your Royal Highness</font><font color="white">
+<font color="white">and Grand Prince Jinmyeong.</font><font color="white"></font></font>
+
+91
+00:07:02,004 --> 00:07:05,424
+<font color="white">Then where is His Majesty right now?</font><font color="white"></font>
+
+92
+00:07:05,508 --> 00:07:09,053
+<font color="white">He went to Salgoji Forest</font><font color="white">
+<font color="white">to battle the rebel forces</font><font color="white"></font></font>
+
+93
+00:07:09,137 --> 00:07:13,724
+<font color="white">who rose to hold him responsible</font><font color="white">
+<font color="white">for his madness.</font><font color="white"></font></font>
+
+94
+00:07:13,808 --> 00:07:15,226
+<font color="white">Battle, you say?</font><font color="white"></font>
+
+95
+00:07:17,728 --> 00:07:18,896
+<font color="white">Mother.</font><font color="white"></font>
+
+96
+00:07:19,480 --> 00:07:21,065
+<font color="white">Are you all right?</font><font color="white"></font>
+
+97
+00:07:21,149 --> 00:07:22,525
+<font color="white">Mother.</font><font color="white"></font>
+
+98
+00:07:22,608 --> 00:07:23,526
+<font color="white">Jinmyeong.</font><font color="white"></font>
+
+99
+00:07:23,609 --> 00:07:25,736
+<font color="white">What should we do now?</font><font color="white"></font>
+
+100
+00:07:26,737 --> 00:07:28,114
+<font color="white">Your Royal Highness.</font><font color="white"></font>
+
+101
+00:07:28,197 --> 00:07:29,198
+<font color="white">It is time</font><font color="white"></font>
+
+102
+00:07:30,450 --> 00:07:34,454
+<font color="white">for Grand Prince Jinmyeong</font><font color="white">
+<font color="white">to ascend the throne.</font><font color="white"></font></font>
+
+103
+00:07:38,040 --> 00:07:39,876
+<font color="white">What did you just say?</font><font color="white"></font>
+
+104
+00:07:39,959 --> 00:07:43,880
+<font color="white">How could you say such a thing</font><font color="white">
+<font color="white">when His Majesty is still alive?</font><font color="white"></font></font>
+
+105
+00:07:44,839 --> 00:07:48,551
+{\an8}<font color="white">Are you saying you want my Jinmyeong</font><font color="white">
+<font color="white">to become a rebel leader?</font><font color="white"></font></font>
+
+106
+00:07:48,634 --> 00:07:49,719
+<font color="white">Do you truly…</font><font color="white"></font>
+
+107
+00:07:51,721 --> 00:07:53,473
+<font color="white">not see</font><font color="white"></font>
+
+108
+00:07:54,056 --> 00:07:55,600
+<font color="white">who the tyrant's blade…</font><font color="white"></font>
+
+109
+00:07:58,394 --> 00:08:00,521
+<font color="white">will come for next?</font><font color="white"></font>
+
+110
+00:08:01,481 --> 00:08:05,276
+<font color="white">Before His Majesty becomes a threat</font><font color="white">
+<font color="white">to you and Grand Prince Jinmyeong,</font><font color="white"></font></font>
+
+111
+00:08:05,359 --> 00:08:07,195
+<font color="white">he must be dethroned.</font><font color="white"></font>
+
+112
+00:08:08,029 --> 00:08:09,197
+<font color="white">Even so…</font><font color="white"></font>
+
+113
+00:08:11,866 --> 00:08:14,452
+<font color="white">Jinmyeong is still too young.</font><font color="white"></font>
+
+114
+00:08:29,217 --> 00:08:30,218
+<font color="white">Must we…</font><font color="white"></font>
+
+115
+00:08:31,886 --> 00:08:33,346
+<font color="white">shed even more blood</font><font color="white"></font>
+
+116
+00:08:34,847 --> 00:08:36,516
+<font color="white">for you to listen to me?</font><font color="white"></font>
+
+117
+00:08:43,606 --> 00:08:44,607
+<font color="white">Three days.</font><font color="white"></font>
+
+118
+00:08:45,149 --> 00:08:47,610
+<font color="white">Give me three days</font><font color="white">
+<font color="white">to contemplate the matter.</font><font color="white"></font></font>
+
+119
+00:08:47,693 --> 00:08:49,153
+<font color="white">Her Royal Highness' funeral--</font><font color="white"></font>
+
+120
+00:08:49,237 --> 00:08:50,363
+<font color="white">I cannot.</font><font color="white"></font>
+
+121
+00:08:51,239 --> 00:08:53,616
+<font color="white">The throne must not be left vacant</font><font color="white">
+<font color="white">for even one day.</font><font color="white"></font></font>
+
+122
+00:08:54,200 --> 00:08:57,203
+{\an8}<font color="white">The coronation will be held</font><font color="white">
+<font color="white">as soon as dawn breaks tomorrow.</font><font color="white"></font></font>
+
+123
+00:08:58,162 --> 00:08:59,163
+{\an8}<font color="white">That is final.</font><font color="white"></font>
+
+124
+00:09:00,581 --> 00:09:03,668
+<font color="white">What if His Majesty were to return?</font><font color="white"></font>
+
+125
+00:09:03,751 --> 00:09:06,379
+<font color="white">How will you handle the consequences?</font><font color="white"></font>
+
+126
+00:09:07,713 --> 00:09:08,923
+<font color="white">This time…</font><font color="white"></font>
+
+127
+00:09:11,008 --> 00:09:13,302
+<font color="white">it will be almost impossible</font><font color="white"></font>
+
+128
+00:09:14,470 --> 00:09:15,805
+<font color="white">for him to return alive.</font><font color="white"></font>
+
+129
+00:09:31,696 --> 00:09:32,613
+<font color="white">Your Majesty.</font><font color="white"></font>
+
+130
+00:09:35,366 --> 00:09:37,410
+<font color="white">Your Majesty…</font><font color="white"></font>
+
+131
+00:09:47,336 --> 00:09:48,296
+<font color="white">Your Majesty.</font><font color="white"></font>
+
+132
+00:09:53,134 --> 00:09:54,176
+<font color="white">Your Majesty!</font><font color="white"></font>
+
+133
+00:09:54,885 --> 00:09:57,638
+<font color="white">Your Majesty!</font><font color="white"></font>
+
+134
+00:09:58,973 --> 00:10:03,894
+<font color="white">COURSE N° 12 HWANSEBAN</font><font color="white"></font>
+
+135
+00:10:16,324 --> 00:10:17,783
+<font color="white">Your Royal Highness.</font><font color="white"></font>
+
+136
+00:10:17,867 --> 00:10:21,704
+<font color="white">A calamity has struck the palace,</font><font color="white">
+<font color="white">so we brought the royal seal to you.</font><font color="white"></font></font>
+
+137
+00:10:22,204 --> 00:10:23,456
+<font color="white">Bring it forth.</font><font color="white"></font>
+
+138
+00:10:28,628 --> 00:10:31,756
+{\an8}<font color="white">This was sent from Sangseowon,</font><font color="white">
+<font color="white">Office of the Royal Seal.</font><font color="white"></font></font>
+
+139
+00:10:31,839 --> 00:10:35,217
+{\an8}<font color="white">We request your wise counsel,</font><font color="white">
+<font color="white">Your Royal Highness.</font><font color="white"></font></font>
+
+140
+00:10:42,683 --> 00:10:46,062
+{\an8}<font color="white">Inform the Ministry of Rites</font><font color="white">
+<font color="white">that Her Royal Highness</font><font color="white"></font></font>
+
+141
+00:10:46,145 --> 00:10:48,856
+{\an8}<font color="white">will do what is right to honor</font><font color="white">
+<font color="white">the royal ancestors and the state,</font><font color="white"></font></font>
+
+142
+00:10:48,939 --> 00:10:51,901
+<font color="white">uphold order within the court,</font><font color="white">
+<font color="white">and calm the disarray.</font><font color="white"></font></font>
+
+143
+00:10:51,984 --> 00:10:53,861
+<font color="white">The coronation for the new king</font><font color="white"></font>
+
+144
+00:10:54,403 --> 00:10:55,655
+<font color="white">will be held soon,</font><font color="white"></font>
+
+145
+00:10:56,155 --> 00:10:58,282
+{\an8}<font color="white">so instruct all officials</font><font color="white">
+<font color="white">to prepare to show their respect.</font><font color="white"></font></font>
+
+146
+00:10:58,908 --> 00:10:59,909
+{\an8}<font color="white">Yes, Your Highness.</font><font color="white"></font>
+
+147
+00:11:06,624 --> 00:11:09,585
+{\an8}<font color="white">Please issue the royal edict.</font><font color="white"></font>
+
+148
+00:11:09,669 --> 00:11:10,795
+{\an8}<font color="white">ROYAL EDICT: OFFICIAL DOCUMENT</font><font color="white">
+<font color="white">CONTAINING THE KING'S COMMAND</font><font color="white"></font></font>
+
+149
+00:11:20,346 --> 00:11:21,389
+<font color="white">Very well.</font><font color="white"></font>
+
+150
+00:11:23,015 --> 00:11:24,517
+<font color="white">I will write the edict.</font><font color="white"></font>
+
+151
+00:11:25,684 --> 00:11:29,355
+<font color="white">However, it will not simply include</font><font color="white">
+<font color="white">the matter of the coronation,</font><font color="white"></font></font>
+
+152
+00:11:31,232 --> 00:11:34,777
+<font color="white">but also a pledge for a new era.</font><font color="white"></font>
+
+153
+00:11:35,694 --> 00:11:36,904
+<font color="white">I understand.</font><font color="white"></font>
+
+154
+00:11:39,448 --> 00:11:42,785
+<font color="white">I, too, will take part in presenting</font><font color="white"></font>
+
+155
+00:11:43,494 --> 00:11:46,914
+<font color="white">a new world to our people</font><font color="white"></font>
+
+156
+00:11:47,623 --> 00:11:53,629
+<font color="white">alongside Grand Prince Jinmyeong,</font><font color="white">
+<font color="white">who will soon ascend the throne.</font><font color="white"></font></font>
+
+157
+00:12:07,226 --> 00:12:08,102
+<font color="white"><i>Have you heard?</i></font><font color="white"></font>
+
+158
+00:12:08,185 --> 00:12:10,312
+<font color="white">The king lost his mind last night,</font><font color="white"></font>
+
+159
+00:12:10,396 --> 00:12:12,189
+<font color="white">murdered his own grandmother,</font><font color="white"></font>
+
+160
+00:12:12,273 --> 00:12:14,150
+<font color="white">and indiscriminately slaughtered</font><font color="white">
+<font color="white">the court officials.</font><font color="white"></font></font>
+
+161
+00:12:14,233 --> 00:12:16,026
+<font color="white">And after committing such a heinous act,</font><font color="white"></font>
+
+162
+00:12:16,569 --> 00:12:18,320
+<font color="white">-he left to hunt!</font><font color="white">
+<font color="white">-How ridiculous!</font><font color="white"></font></font>
+
+163
+00:12:18,904 --> 00:12:20,990
+<font color="white">The current king will be dethroned,</font><font color="white">
+<font color="white">and a new king will ascend the throne.</font><font color="white"></font></font>
+
+164
+00:12:21,073 --> 00:12:22,116
+<font color="white">Who will be the new king?</font><font color="white"></font>
+
+165
+00:12:22,199 --> 00:12:23,367
+<font color="white">Grand Prince Jinmyeong.</font><font color="white"></font>
+
+166
+00:12:23,451 --> 00:12:25,536
+<font color="white">He will soon ascend the throne.</font><font color="white"></font>
+
+167
+00:12:25,619 --> 00:12:28,831
+<font color="white">Word is that the king died</font><font color="white">
+<font color="white">in a hunting accident.</font><font color="white"></font></font>
+
+168
+00:12:28,914 --> 00:12:31,459
+<font color="white">-The king has passed? Is that true?</font><font color="white">
+<font color="white">-Yes.</font><font color="white"></font></font>
+
+169
+00:12:31,542 --> 00:12:32,960
+<font color="white">I heard he was burned to death.</font><font color="white"></font>
+
+170
+00:12:33,043 --> 00:12:35,588
+<font color="white">-He was punished by the heavens.</font><font color="white">
+<font color="white">-Indeed.</font><font color="white"></font></font>
+
+171
+00:12:36,547 --> 00:12:40,092
+{\an8}<font color="white">CORONATION</font><font color="white"></font>
+
+172
+00:12:45,389 --> 00:12:48,309
+<font color="white"><i>Our nation has been cultivating virtue</i></font><font color="white">
+<font color="white"><i>for one hundred years,</i></font></font><font color="white"></font>
+
+173
+00:12:48,392 --> 00:12:51,145
+<font color="white"><i>and by doing so,</i></font><font color="white">
+<font color="white"><i>it has let down strong and healthy roots.</i></font></font><font color="white"></font>
+
+174
+00:12:51,729 --> 00:12:55,691
+<font color="white"><i>Unfortunately,</i></font><font color="white">
+<font color="white"><i>our current king neglected his duties,</i></font></font><font color="white"></font>
+
+175
+00:12:55,774 --> 00:12:59,153
+<font color="white"><i>crushing the people's trust</i></font><font color="white">
+<font color="white"><i>and plunging them into distress.</i></font></font><font color="white"></font>
+
+176
+00:12:59,236 --> 00:13:02,740
+<font color="white"><i>-For the sake of our nation…</i></font><font color="white">
+<font color="white"><i>-…and its people,</i></font></font><font color="white"></font>
+
+177
+00:13:02,823 --> 00:13:05,159
+<font color="white"><i>by the mandate of the heavens,</i></font><font color="white"></font>
+
+178
+00:13:05,242 --> 00:13:08,370
+<font color="white"><i>Grand Prince Jinmyeong</i></font><font color="white">
+<font color="white"><i>will be appointed as the new king</i></font></font><font color="white"></font>
+
+179
+00:13:08,454 --> 00:13:11,290
+<font color="white"><i>and shall ascend the throne</i></font><font color="white">
+<font color="white"><i>as the 11th King of Joseon.</i></font></font><font color="white"></font>
+
+180
+00:13:11,373 --> 00:13:13,709
+<font color="white"><i>As the new king,</i></font><font color="white"></font>
+
+181
+00:13:13,792 --> 00:13:19,173
+<font color="white"><i>may he rule wisely</i></font><font color="white">
+<font color="white"><i>and save his people from their concerns.</i></font></font><font color="white"></font>
+
+182
+00:13:19,798 --> 00:13:22,885
+<font color="white">Long live the king.</font><font color="white"></font>
+
+183
+00:13:22,968 --> 00:13:26,514
+<font color="white">-Long live the king!</font><font color="white">
+<font color="white">-Long live the king!</font><font color="white"></font></font>
+
+184
+00:13:26,597 --> 00:13:30,059
+{\an8}<font color="white">-Long live the king!</font><font color="white">
+<font color="white">-Long live the king!</font><font color="white"></font></font>
+
+185
+00:13:30,142 --> 00:13:33,479
+<font color="white">-Long live the king!</font><font color="white">
+<font color="white">-Long live the king!</font><font color="white"></font></font>
+
+186
+00:13:52,498 --> 00:13:55,501
+<font color="white">The reign of the tyrant is over at last.</font><font color="white"></font>
+
+187
+00:13:58,379 --> 00:13:59,797
+<font color="white">Congratulations.</font><font color="white"></font>
+
+188
+00:14:02,800 --> 00:14:04,051
+<font color="white">Your efforts for this very day</font><font color="white"></font>
+
+189
+00:14:05,135 --> 00:14:06,345
+<font color="white">have finally paid off.</font><font color="white"></font>
+
+190
+00:14:08,264 --> 00:14:10,432
+<font color="white">I owe this glory to you all</font><font color="white"></font>
+
+191
+00:14:11,016 --> 00:14:12,351
+<font color="white">who have assisted me throughout.</font><font color="white"></font>
+
+192
+00:14:13,352 --> 00:14:17,648
+<font color="white">Soon, the people will offer you</font><font color="white">
+<font color="white">their support and favor.</font><font color="white"></font></font>
+
+193
+00:14:17,731 --> 00:14:20,359
+<font color="white">You should ascend the throne then.</font><font color="white"></font>
+
+194
+00:14:20,985 --> 00:14:24,071
+<font color="white">And become a sage king for us all.</font><font color="white"></font>
+
+195
+00:14:24,989 --> 00:14:26,949
+<font color="white">-Become a sage king for us.</font><font color="white">
+<font color="white">-Become a sage king for us.</font><font color="white"></font></font>
+
+196
+00:14:30,911 --> 00:14:32,413
+<font color="white">My goodness.</font><font color="white"></font>
+
+197
+00:14:34,582 --> 00:14:36,959
+<font color="white">It has been less than half a day</font><font color="white"></font>
+
+198
+00:14:37,543 --> 00:14:39,712
+<font color="white">since our new king ascended the throne.</font><font color="white"></font>
+
+199
+00:14:41,130 --> 00:14:42,298
+<font color="white">Save your breath.</font><font color="white"></font>
+
+200
+00:14:45,259 --> 00:14:46,886
+<font color="white">-Yes, Your Highness.</font><font color="white">
+<font color="white">-Yes, Your Highness.</font><font color="white"></font></font>
+
+201
+00:14:47,678 --> 00:14:50,931
+<font color="white">What happened to His Majesty</font><font color="white">
+<font color="white">after he went to Salgoji Forest?</font><font color="white"></font></font>
+
+202
+00:14:51,015 --> 00:14:53,309
+<font color="white">They say there were no survivors,</font><font color="white"></font>
+
+203
+00:14:53,392 --> 00:14:54,268
+<font color="white">so it seems</font><font color="white"></font>
+
+204
+00:14:54,852 --> 00:14:57,229
+<font color="white">no one has made it through last night.</font><font color="white"></font>
+
+205
+00:14:59,815 --> 00:15:01,275
+<font color="white">I find it odd</font><font color="white"></font>
+
+206
+00:15:01,901 --> 00:15:04,945
+<font color="white">that the chief royal cook</font><font color="white">
+<font color="white">found out and got away.</font><font color="white"></font></font>
+
+207
+00:15:06,906 --> 00:15:08,157
+<font color="white">Do not worry.</font><font color="white"></font>
+
+208
+00:15:08,699 --> 00:15:10,117
+<font color="white">With His Majesty gone from the palace,</font><font color="white"></font>
+
+209
+00:15:10,200 --> 00:15:11,911
+<font color="white">the chief royal cook's life</font><font color="white"></font>
+
+210
+00:15:12,661 --> 00:15:13,662
+<font color="white">is at its close.</font><font color="white"></font>
+
+211
+00:15:16,540 --> 00:15:18,000
+<font color="white"><i>That's impossible.</i></font><font color="white"></font>
+
+212
+00:15:18,083 --> 00:15:21,754
+<font color="white">His Majesty had agreed to eat</font><font color="white">
+<font color="white">with the Grand Royal Queen Dowager.</font><font color="white"></font></font>
+
+213
+00:15:21,837 --> 00:15:24,214
+<font color="white">So why would he harm her?</font><font color="white"></font>
+
+214
+00:15:24,298 --> 00:15:25,633
+<font color="white">Or his subjects?</font><font color="white"></font>
+
+215
+00:15:26,634 --> 00:15:28,844
+<font color="white">A new king ascended the throne overnight.</font><font color="white"></font>
+
+216
+00:15:28,928 --> 00:15:30,471
+<font color="white">There is nothing we can do now.</font><font color="white"></font>
+
+217
+00:15:34,600 --> 00:15:36,810
+<font color="white">If Grand Prince Jinmyeong</font><font color="white">
+<font color="white">ascended the throne,</font><font color="white"></font></font>
+
+218
+00:15:37,853 --> 00:15:39,939
+<font color="white">what's going to happen to His Majesty?</font><font color="white"></font>
+
+219
+00:15:40,940 --> 00:15:44,693
+<font color="white">Upon hearing you were taken</font><font color="white">
+<font color="white">by a band of rebels,</font><font color="white"></font></font>
+
+220
+00:15:44,777 --> 00:15:46,654
+<font color="white">he went to Salgoji Forest,</font><font color="white"></font>
+
+221
+00:15:47,237 --> 00:15:48,739
+<font color="white">and he has not been seen since.</font><font color="white"></font>
+
+222
+00:15:50,532 --> 00:15:52,534
+<font color="white">He went all the way there because of me?</font><font color="white"></font>
+
+223
+00:15:53,327 --> 00:15:56,705
+<font color="white">They say there were piles of dead bodies</font><font color="white"></font>
+
+224
+00:15:57,331 --> 00:15:58,832
+<font color="white">at Salgoji Forest.</font><font color="white"></font>
+
+225
+00:15:59,416 --> 00:16:01,502
+<font color="white">No one has found his body yet,</font><font color="white"></font>
+
+226
+00:16:02,127 --> 00:16:03,963
+<font color="white">but it is unlikely he survived.</font><font color="white"></font>
+
+227
+00:16:06,924 --> 00:16:07,883
+<font color="white">It can't be.</font><font color="white"></font>
+
+228
+00:16:08,467 --> 00:16:11,512
+<font color="white">I shall go out and see</font><font color="white">
+<font color="white">if I can get more news.</font><font color="white"></font></font>
+
+229
+00:16:11,595 --> 00:16:14,473
+<font color="white">Wait here until I get back.</font><font color="white"></font>
+
+230
+00:16:15,265 --> 00:16:16,684
+<font color="white">Wait.</font><font color="white"></font>
+
+231
+00:16:22,064 --> 00:16:22,940
+<font color="white">Take this.</font><font color="white"></font>
+
+232
+00:16:26,402 --> 00:16:29,446
+<font color="white">Please find His Majesty</font><font color="white">
+<font color="white">and give this to him.</font><font color="white"></font></font>
+
+233
+00:16:30,072 --> 00:16:31,532
+<font color="white">Tell him I'm safe.</font><font color="white"></font>
+
+234
+00:16:33,659 --> 00:16:34,660
+<font color="white">I shall.</font><font color="white"></font>
+
+235
+00:16:43,252 --> 00:16:44,628
+<font color="white">Court Lady Kim…</font><font color="white"></font>
+
+236
+00:16:45,754 --> 00:16:47,965
+{\an8}<font color="white">I cannot believe you died</font><font color="white">
+<font color="white">such a futile death.</font><font color="white"></font></font>
+
+237
+00:16:49,508 --> 00:16:52,052
+<font color="white">I do not understand what is happening.</font><font color="white"></font>
+
+238
+00:16:52,136 --> 00:16:54,263
+{\an8}<font color="white">How can everything change overnight?</font><font color="white"></font>
+
+239
+00:16:54,346 --> 00:16:56,890
+{\an8}<font color="white">I hope our chief royal cook</font><font color="white">
+<font color="white">is somewhere safe.</font><font color="white"></font></font>
+
+240
+00:16:56,974 --> 00:16:59,018
+<font color="white">It worries me that she just vanished.</font><font color="white"></font>
+
+241
+00:16:59,101 --> 00:17:00,394
+<font color="white">It worries me too.</font><font color="white"></font>
+
+242
+00:17:00,477 --> 00:17:02,563
+<font color="white">She left without a word to me.</font><font color="white"></font>
+
+243
+00:17:04,565 --> 00:17:07,818
+<font color="white">If she returned to the future</font><font color="white">
+<font color="white">that she said she came from,</font><font color="white"></font></font>
+
+244
+00:17:08,444 --> 00:17:10,320
+<font color="white">I would not be so worried.</font><font color="white"></font>
+
+245
+00:17:10,404 --> 00:17:13,115
+<font color="white">What are you talking about?</font><font color="white"></font>
+
+246
+00:17:13,198 --> 00:17:15,617
+<font color="white">Our chief royal cook came from the future?</font><font color="white"></font>
+
+247
+00:17:15,701 --> 00:17:18,078
+<font color="white">-Well…</font><font color="white">
+<font color="white">-Are you all right, Maid Seo?</font><font color="white"></font></font>
+
+248
+00:17:18,162 --> 00:17:19,621
+<font color="white">Are you not feeling well?</font><font color="white"></font>
+
+249
+00:17:19,705 --> 00:17:21,290
+<font color="white">-No, it is--</font><font color="white">
+<font color="white">-There is already enough madness</font><font color="white"></font></font>
+
+250
+00:17:21,373 --> 00:17:23,500
+<font color="white">in the palace as it is.</font><font color="white"></font>
+
+251
+00:17:23,584 --> 00:17:26,462
+<font color="white">-Get a hold of yourself.</font><font color="white">
+<font color="white">-This is so frustrating!</font><font color="white"></font></font>
+
+252
+00:17:26,545 --> 00:17:28,589
+<font color="white">Why can you not believe me?</font><font color="white"></font>
+
+253
+00:17:28,672 --> 00:17:32,176
+<font color="white">This is why</font><font color="white">
+<font color="white">she did not tell any of you about it.</font><font color="white"></font></font>
+
+254
+00:17:34,428 --> 00:17:35,596
+<font color="white">Miss…</font><font color="white"></font>
+
+255
+00:17:36,388 --> 00:17:39,266
+<font color="white">Is it true that His Majesty lost his mind</font><font color="white"></font>
+
+256
+00:17:39,349 --> 00:17:42,311
+<font color="white">and plunged the palace into chaos?</font><font color="white"></font>
+
+257
+00:17:42,394 --> 00:17:45,481
+<font color="white">He did have fits,</font><font color="white">
+<font color="white">but nothing like this has ever happened.</font><font color="white"></font></font>
+
+258
+00:17:45,564 --> 00:17:47,649
+<font color="white">I find it hard to believe.</font><font color="white"></font>
+
+259
+00:17:50,277 --> 00:17:51,987
+<font color="white">How have you all been?</font><font color="white"></font>
+
+260
+00:18:08,420 --> 00:18:09,421
+<font color="white"><i>Your Majesty.</i></font><font color="white"></font>
+
+261
+00:18:11,048 --> 00:18:12,800
+<font color="white"><i>Where are you?</i></font><font color="white"></font>
+
+262
+00:18:15,135 --> 00:18:16,136
+<font color="white"><i>Who are you?</i></font><font color="white"></font>
+
+263
+00:18:17,262 --> 00:18:18,138
+<font color="white">Are you Korean?</font><font color="white"></font>
+
+264
+00:18:18,222 --> 00:18:19,890
+<font color="white"><i>Could she be a </i></font><font color="white"><font color="white">gwinyeo</font><font color="white"></font><font color="white"><i>?</i></font></font><font color="white"></font>
+
+265
+00:18:19,973 --> 00:18:21,016
+<font color="white">No, stop it.</font><font color="white"></font>
+
+266
+00:18:21,809 --> 00:18:23,018
+<font color="white"><i>Halt!</i></font><font color="white"></font>
+
+267
+00:18:23,936 --> 00:18:27,189
+<font color="white"><i>I command that she be immediately</i></font><font color="white"></font>
+
+268
+00:18:27,272 --> 00:18:29,274
+<font color="white"><i>appointed as the chief royal cook!</i></font><font color="white"></font>
+
+269
+00:18:30,734 --> 00:18:33,821
+<font color="white"><i>Now that I've survived</i></font><font color="white">
+<font color="white"><i>the harrowing, difficult times…</i></font></font><font color="white"></font>
+
+270
+00:18:34,446 --> 00:18:36,115
+<font color="white"><i>A true cook</i></font><font color="white"></font>
+
+271
+00:18:36,198 --> 00:18:39,034
+<font color="white"><i>does not blame the lack of time,</i></font><font color="white">
+<font color="white"><i>but selects good ingredients</i></font></font><font color="white"></font>
+
+272
+00:18:39,118 --> 00:18:41,120
+<font color="white"><i>to create an exquisite dish.</i></font><font color="white"></font>
+
+273
+00:18:42,037 --> 00:18:43,580
+<font color="white"><i>…I realize</i></font><font color="white"></font>
+
+274
+00:18:44,164 --> 00:18:47,501
+<font color="white"><i>that you always made me</i></font><font color="white">
+<font color="white"><i>want to become a better chef.</i></font></font><font color="white"></font>
+
+275
+00:18:48,293 --> 00:18:51,421
+<font color="white"><i>I do not wish to eat anything tonight.</i></font><font color="white"></font>
+
+276
+00:18:52,631 --> 00:18:54,633
+<font color="white"><i>Now, if you're not there to eat my food,</i></font><font color="white"></font>
+
+277
+00:18:55,551 --> 00:18:57,719
+<font color="white"><i>I have no reason to cook.</i></font><font color="white"></font>
+
+278
+00:18:59,221 --> 00:19:00,264
+<font color="white"><i>Promise me…</i></font><font color="white"></font>
+
+279
+00:19:01,014 --> 00:19:02,975
+<font color="white"><i>that you will never</i></font><font color="white">
+<font color="white"><i>let yourself get hurt again.</i></font></font><font color="white"></font>
+
+280
+00:19:07,354 --> 00:19:10,023
+<font color="white"><i>I can finally be honest with my feelings.</i></font><font color="white"></font>
+
+281
+00:19:12,776 --> 00:19:13,986
+<font color="white">I miss you…</font><font color="white"></font>
+
+282
+00:19:15,279 --> 00:19:16,238
+<font color="white">Your Majesty.</font><font color="white"></font>
+
+283
+00:19:31,587 --> 00:19:33,130
+<font color="white">It is an ambush!</font><font color="white"></font>
+
+284
+00:19:38,927 --> 00:19:41,513
+{\an8}<font color="white"><i>Are you saying</i></font><font color="white">
+<font color="white"><i>you lost the dethroned king?</i></font></font><font color="white"></font>
+
+285
+00:19:42,598 --> 00:19:44,933
+<font color="white">If what he says is true,</font><font color="white">
+<font color="white">is this not a disaster, Your Highness?</font><font color="white"></font></font>
+
+286
+00:19:46,727 --> 00:19:48,437
+<font color="white">I apologize, Your Highness.</font><font color="white"></font>
+
+287
+00:19:48,520 --> 00:19:52,065
+<font color="white">I will bring you his head</font><font color="white">
+<font color="white">within three days.</font><font color="white"></font></font>
+
+288
+00:19:54,193 --> 00:19:55,360
+<font color="white">Leave it.</font><font color="white"></font>
+
+289
+00:19:56,904 --> 00:19:59,448
+<font color="white">A tiger that has lost its territory</font><font color="white"></font>
+
+290
+00:20:00,324 --> 00:20:03,035
+<font color="white">can do nothing but roar out in rage.</font><font color="white"></font>
+
+291
+00:20:04,536 --> 00:20:05,579
+<font color="white">Lord Yoo.</font><font color="white"></font>
+
+292
+00:20:06,121 --> 00:20:07,080
+<font color="white">You may enter.</font><font color="white"></font>
+
+293
+00:20:11,043 --> 00:20:13,253
+<font color="white">The remnants of Urimwi</font><font color="white">
+<font color="white">ambushed the North Gate.</font><font color="white"></font></font>
+
+294
+00:20:13,337 --> 00:20:14,171
+<font color="white">What?</font><font color="white"></font>
+
+295
+00:20:14,963 --> 00:20:16,673
+<font color="white">Urimwi launched an ambush?</font><font color="white"></font>
+
+296
+00:20:16,757 --> 00:20:17,674
+<font color="white">What should we do?</font><font color="white"></font>
+
+297
+00:20:17,758 --> 00:20:20,886
+<font color="white">We have a new king,</font><font color="white">
+<font color="white">so this stands as an act of treason.</font><font color="white"></font></font>
+
+298
+00:20:23,722 --> 00:20:26,433
+<font color="white">What more can a dethroned king</font><font color="white"></font>
+
+299
+00:20:26,975 --> 00:20:28,393
+<font color="white">who is on the run do?</font><font color="white"></font>
+
+300
+00:20:29,686 --> 00:20:31,480
+<font color="white">Your Highness!</font><font color="white"></font>
+
+301
+00:20:31,563 --> 00:20:33,482
+<font color="white">We urgently request your presence.</font><font color="white"></font>
+
+302
+00:20:49,373 --> 00:20:52,042
+<font color="white">Why must it be so hard</font><font color="white">
+<font color="white">to enter my own home?</font><font color="white"></font></font>
+
+303
+00:21:01,218 --> 00:21:04,304
+<font color="white">Consort Kang,</font><font color="white">
+<font color="white">I truly hoped you were not one of them.</font><font color="white"></font></font>
+
+304
+00:21:05,222 --> 00:21:07,766
+<font color="white">I thought you harmed Jinmyeong</font><font color="white">
+<font color="white">only out of jealousy toward my cook.</font><font color="white"></font></font>
+
+305
+00:21:10,310 --> 00:21:12,646
+<font color="white">I see the hands that used to console me…</font><font color="white"></font>
+
+306
+00:21:16,066 --> 00:21:17,901
+<font color="white">were hiding a blade.</font><font color="white"></font>
+
+307
+00:21:18,485 --> 00:21:23,031
+<font color="white">I waited for this day to come</font><font color="white">
+<font color="white">from the very beginning.</font><font color="white"></font></font>
+
+308
+00:21:23,657 --> 00:21:26,994
+<font color="white">I will not seek</font><font color="white">
+<font color="white">your understanding or forgiveness.</font><font color="white"></font></font>
+
+309
+00:21:33,917 --> 00:21:36,670
+<font color="white">Yes. That is what I expect of you.</font><font color="white"></font>
+
+310
+00:21:37,462 --> 00:21:39,047
+<font color="white">But do not forget this.</font><font color="white"></font>
+
+311
+00:21:39,840 --> 00:21:41,675
+<font color="white">One who bears a sword with a grin…</font><font color="white"></font>
+
+312
+00:21:43,552 --> 00:21:45,971
+<font color="white">will eventually be struck by it.</font><font color="white"></font>
+
+313
+00:21:53,353 --> 00:21:54,187
+<font color="white">Uncle.</font><font color="white"></font>
+
+314
+00:21:54,855 --> 00:21:56,481
+<font color="white">You are back, Your Majesty.</font><font color="white"></font>
+
+315
+00:21:58,775 --> 00:21:59,776
+<font color="white">Yes.</font><font color="white"></font>
+
+316
+00:22:00,569 --> 00:22:01,862
+<font color="white">I am back alive.</font><font color="white"></font>
+
+317
+00:22:03,363 --> 00:22:04,948
+<font color="white">We must have one final conversation.</font><font color="white"></font>
+
+318
+00:22:22,424 --> 00:22:25,719
+<font color="white">I see the preparations at Salgoji Forest</font><font color="white">
+<font color="white">were not sufficient.</font><font color="white"></font></font>
+
+319
+00:22:27,679 --> 00:22:29,598
+<font color="white">They were more than sufficient.</font><font color="white"></font>
+
+320
+00:22:30,599 --> 00:22:31,558
+<font color="white">However,</font><font color="white"></font>
+
+321
+00:22:32,142 --> 00:22:33,935
+<font color="white">you chose the wrong ground for the battle.</font><font color="white"></font>
+
+322
+00:22:36,354 --> 00:22:37,647
+<font color="white">You wanted the people to think</font><font color="white"></font>
+
+323
+00:22:38,148 --> 00:22:41,777
+<font color="white">the tyrannical king who killed his own kin</font><font color="white">
+<font color="white">went hunting in Salgoji Forest,</font><font color="white"></font></font>
+
+324
+00:22:42,360 --> 00:22:44,071
+<font color="white">where he was punished by the heavens.</font><font color="white"></font>
+
+325
+00:22:44,654 --> 00:22:46,490
+<font color="white">Is that not right?</font><font color="white"></font>
+
+326
+00:22:47,282 --> 00:22:48,241
+<font color="white">However,</font><font color="white"></font>
+
+327
+00:22:48,325 --> 00:22:51,369
+<font color="white">you overlooked the fact that</font><font color="white">
+<font color="white">I am familiar with the terrain there.</font><font color="white"></font></font>
+
+328
+00:22:53,705 --> 00:22:57,626
+<font color="white">Now I see why my men lost you.</font><font color="white"></font>
+
+329
+00:22:58,126 --> 00:23:02,089
+<font color="white">So, did you leave for the forest</font><font color="white">
+<font color="white">fully aware of the disaster</font><font color="white"></font></font>
+
+330
+00:23:03,131 --> 00:23:04,674
+<font color="white">that would befall the palace?</font><font color="white"></font>
+
+331
+00:23:05,342 --> 00:23:08,804
+<font color="white">Were you also aware I was behind the plot?</font><font color="white"></font>
+
+332
+00:23:08,887 --> 00:23:11,973
+<font color="white">I realized</font><font color="white">
+<font color="white">right before I left for the forest.</font><font color="white"></font></font>
+
+333
+00:23:14,142 --> 00:23:15,685
+<font color="white">I just was not certain.</font><font color="white"></font>
+
+334
+00:23:17,687 --> 00:23:18,563
+<font color="white">Do explain how.</font><font color="white"></font>
+
+335
+00:23:22,943 --> 00:23:26,071
+<font color="white"><i>"The edges of objects</i></font><font color="white">
+<font color="white"><i>are always harder to see,</i></font></font><font color="white"></font>
+
+336
+00:23:26,154 --> 00:23:29,741
+<font color="white">and when you sleep,</font><font color="white">
+<font color="white">be sure to lock the latch securely."</font><font color="white"></font></font>
+
+337
+00:23:29,825 --> 00:23:30,826
+<font color="white">That was the message.</font><font color="white"></font>
+
+338
+00:23:31,409 --> 00:23:33,328
+{\an8}<font color="white"><i>It is a riddle based on</i></font><font color="white">
+<font color="white"><i>the sounds of characters.</i></font></font><font color="white"></font>
+
+339
+00:23:33,411 --> 00:23:36,123
+{\an8}<font color="white"><i>Did Tang Bailong</i></font><font color="white">
+<font color="white"><i>try to send me a message with a riddle?</i></font></font><font color="white"></font>
+
+340
+00:23:36,998 --> 00:23:38,166
+<font color="white">Je</font><font color="white"><font color="white"><i> for "edge."</i></font></font><font color="white"></font>
+
+341
+00:23:39,126 --> 00:23:41,336
+<font color="white">San</font><font color="white"><font color="white"><i> for "latch."</i></font></font><font color="white"></font>
+
+342
+00:23:41,419 --> 00:23:42,462
+<font color="white">JESAN</font><font color="white"></font>
+
+343
+00:23:46,466 --> 00:23:50,428
+<font color="white">I see the Ming cook</font><font color="white">
+<font color="white">has spoken out of turn.</font><font color="white"></font></font>
+
+344
+00:23:50,512 --> 00:23:53,098
+<font color="white">Either way, you lost.</font><font color="white"></font>
+
+345
+00:23:53,974 --> 00:23:54,891
+<font color="white">Do you not agree?</font><font color="white"></font>
+
+346
+00:23:54,975 --> 00:23:57,435
+<font color="white">It must be retribution</font><font color="white">
+<font color="white">for the Muin Literati Purge.</font><font color="white"></font></font>
+
+347
+00:23:59,521 --> 00:24:01,857
+<font color="white">Then are you prepared to accept</font><font color="white"></font>
+
+348
+00:24:03,066 --> 00:24:04,734
+<font color="white">whatever punishment is given to you?</font><font color="white"></font>
+
+349
+00:24:04,818 --> 00:24:06,403
+<font color="white">I have already been dethroned.</font><font color="white"></font>
+
+350
+00:24:08,613 --> 00:24:10,615
+<font color="white">What more do you want from me?</font><font color="white"></font>
+
+351
+00:24:10,699 --> 00:24:15,412
+<font color="white">You resented your grandmother</font><font color="white">
+<font color="white">and her Han family so much,</font><font color="white"></font></font>
+
+352
+00:24:15,495 --> 00:24:16,454
+<font color="white">and it was I</font><font color="white"></font>
+
+353
+00:24:17,289 --> 00:24:21,084
+<font color="white">who killed them on your behalf,</font><font color="white">
+<font color="white">was it not?</font><font color="white"></font></font>
+
+354
+00:24:24,504 --> 00:24:25,463
+<font color="white">Now,</font><font color="white"></font>
+
+355
+00:24:26,715 --> 00:24:30,719
+<font color="white">it is time for you</font><font color="white">
+<font color="white">to take full responsibility.</font><font color="white"></font></font>
+
+356
+00:24:32,846 --> 00:24:35,849
+<font color="white">It is true</font><font color="white">
+<font color="white">that I once wanted them all dead.</font><font color="white"></font></font>
+
+357
+00:24:35,932 --> 00:24:38,518
+<font color="white">However, I was going to reconcile</font><font color="white">
+<font color="white">with my grandmother.</font><font color="white"></font></font>
+
+358
+00:24:38,602 --> 00:24:39,561
+<font color="white">What if you did?</font><font color="white"></font>
+
+359
+00:24:40,103 --> 00:24:41,313
+<font color="white">What would that have changed?</font><font color="white"></font>
+
+360
+00:24:42,147 --> 00:24:45,525
+<font color="white">What about the lives</font><font color="white">
+<font color="white">of the loyal subjects you killed</font><font color="white"></font></font>
+
+361
+00:24:45,609 --> 00:24:47,152
+<font color="white">during the Muin Literati Purge?</font><font color="white"></font>
+
+362
+00:24:52,199 --> 00:24:54,576
+<font color="white"><i>What about the officials you took down</i></font><font color="white">
+<font color="white"><i>using </i></font></font><font color="white"><font color="white">chaehong</font><font color="white"></font><font color="white"><i>,</i></font></font><font color="white"></font>
+
+363
+00:24:54,659 --> 00:24:56,036
+<font color="white"><i>led by the Chief Royal Secretary,</i></font><font color="white"></font>
+
+364
+00:24:56,620 --> 00:24:58,830
+<font color="white">under the guise of avenging</font><font color="white">
+<font color="white">the deposed queen?</font><font color="white"></font></font>
+
+365
+00:24:59,414 --> 00:25:00,624
+<font color="white">Have you forgotten</font><font color="white"></font>
+
+366
+00:25:01,666 --> 00:25:03,919
+<font color="white">all that happened in those days?</font><font color="white"></font>
+
+367
+00:25:04,002 --> 00:25:06,004
+<font color="white">Have you forgotten</font><font color="white">
+<font color="white">the pain and suffering you caused?</font><font color="white"></font></font>
+
+368
+00:25:13,929 --> 00:25:16,097
+<font color="white">It is all my fault.</font><font color="white"></font>
+
+369
+00:25:19,184 --> 00:25:20,894
+<font color="white">I have absolutely no excuse…</font><font color="white"></font>
+
+370
+00:25:23,563 --> 00:25:25,190
+<font color="white">for what happened.</font><font color="white"></font>
+
+371
+00:25:27,776 --> 00:25:29,736
+<font color="white">Now you show remorse?</font><font color="white"></font>
+
+372
+00:25:31,238 --> 00:25:32,989
+<font color="white">What more must I do</font><font color="white"></font>
+
+373
+00:25:34,532 --> 00:25:36,618
+<font color="white">to absolve myself of my sins?</font><font color="white"></font>
+
+374
+00:25:37,744 --> 00:25:38,870
+<font color="white">Though I am not sure</font><font color="white"></font>
+
+375
+00:25:39,871 --> 00:25:42,249
+<font color="white">if I can be absolved of them at all.</font><font color="white"></font>
+
+376
+00:25:43,124 --> 00:25:44,751
+<font color="white">The very thought of them…</font><font color="white"></font>
+
+377
+00:25:47,170 --> 00:25:49,047
+<font color="white">torments me greatly as well.</font><font color="white"></font>
+
+378
+00:25:49,130 --> 00:25:50,173
+<font color="white">That is why</font><font color="white"></font>
+
+379
+00:25:50,257 --> 00:25:53,343
+<font color="white">I returned everything to order</font><font color="white">
+<font color="white">with a revolt.</font><font color="white"></font></font>
+
+380
+00:25:53,426 --> 00:25:55,053
+<font color="white">Your mother's tragedy.</font><font color="white"></font>
+
+381
+00:25:55,136 --> 00:25:57,305
+<font color="white">Your late father</font><font color="white">
+<font color="white">and the Han family's mistake</font><font color="white"></font></font>
+
+382
+00:25:57,389 --> 00:25:58,932
+<font color="white">of putting you on the throne!</font><font color="white"></font>
+
+383
+00:25:59,015 --> 00:26:00,016
+<font color="white">You!</font><font color="white"></font>
+
+384
+00:26:00,100 --> 00:26:01,893
+<font color="white">You should never have been king.</font><font color="white"></font>
+
+385
+00:26:01,977 --> 00:26:03,270
+<font color="white">It should have been me!</font><font color="white"></font>
+
+386
+00:26:03,353 --> 00:26:05,605
+<font color="white">The throne should have been mine!</font><font color="white"></font>
+
+387
+00:26:13,530 --> 00:26:15,573
+<font color="white">So that is what this was all about?</font><font color="white"></font>
+
+388
+00:26:16,950 --> 00:26:19,869
+<font color="white">I see you wanted to be king, Uncle.</font><font color="white"></font>
+
+389
+00:26:21,037 --> 00:26:22,247
+<font color="white">I have one question.</font><font color="white"></font>
+
+390
+00:26:22,330 --> 00:26:24,082
+<font color="white">Why did you return to the palace?</font><font color="white"></font>
+
+391
+00:26:24,165 --> 00:26:25,125
+<font color="white">There was</font><font color="white"></font>
+
+392
+00:26:26,001 --> 00:26:28,712
+<font color="white">no place for me</font><font color="white">
+<font color="white">to hide on this land anyway,</font><font color="white"></font></font>
+
+393
+00:26:28,795 --> 00:26:31,256
+<font color="white">so I wanted to settle things with you</font><font color="white">
+<font color="white">once and for all.</font><font color="white"></font></font>
+
+394
+00:26:31,339 --> 00:26:32,215
+<font color="white">Very well.</font><font color="white"></font>
+
+395
+00:26:33,008 --> 00:26:33,842
+<font color="white">Tell me.</font><font color="white"></font>
+
+396
+00:26:34,384 --> 00:26:35,218
+<font color="white">What do you want?</font><font color="white"></font>
+
+397
+00:26:37,971 --> 00:26:40,932
+<font color="white">I want your word</font><font color="white">
+<font color="white">that you will uphold Jinmyeong's reign,</font><font color="white"></font></font>
+
+398
+00:26:42,309 --> 00:26:44,477
+<font color="white">so he does not make the mistakes I did.</font><font color="white"></font>
+
+399
+00:26:45,312 --> 00:26:49,024
+<font color="white">Then I will take full responsibility</font><font color="white">
+<font color="white">and accept my dethronement.</font><font color="white"></font></font>
+
+400
+00:26:50,400 --> 00:26:51,901
+<font color="white">I am prepared to do so.</font><font color="white"></font>
+
+401
+00:26:53,820 --> 00:26:55,113
+<font color="white">What a just ruler you are.</font><font color="white"></font>
+
+402
+00:26:56,239 --> 00:26:57,449
+<font color="white">Very well.</font><font color="white"></font>
+
+403
+00:26:57,532 --> 00:27:01,453
+<font color="white">I will banish you</font><font color="white">
+<font color="white">to where your mother is buried.</font><font color="white"></font></font>
+
+404
+00:27:02,037 --> 00:27:02,996
+<font color="white">Very well.</font><font color="white"></font>
+
+405
+00:27:04,706 --> 00:27:07,208
+<font color="white">If shouldering the weight of it all</font><font color="white"></font>
+
+406
+00:27:07,292 --> 00:27:09,544
+<font color="white">is the way to atone for my sins.</font><font color="white"></font>
+
+407
+00:27:14,507 --> 00:27:18,136
+<font color="white"><i>Just as I thought,</i></font><font color="white">
+<font color="white"><i>I cannot leave you be, Uncle.</i></font></font><font color="white"></font>
+
+408
+00:27:18,219 --> 00:27:20,513
+<font color="white"><i>I may be a living criminal,</i></font><font color="white"></font>
+
+409
+00:27:23,183 --> 00:27:24,434
+<font color="white"><i>but you are</i></font><font color="white"></font>
+
+410
+00:27:24,517 --> 00:27:26,853
+<font color="white"><i>a true tyrant possessed by madness.</i></font><font color="white"></font>
+
+411
+00:27:29,022 --> 00:27:31,024
+<font color="white"><i>You sure have changed a great deal</i></font><font color="white"></font>
+
+412
+00:27:31,107 --> 00:27:33,777
+<font color="white"><i>after meeting the chief royal cook,</i></font><font color="white">
+<font color="white"><i>Your Majesty.</i></font></font><font color="white"></font>
+
+413
+00:27:41,826 --> 00:27:43,745
+<font color="white">Here is the journal you asked for.</font><font color="white"></font>
+
+414
+00:27:43,828 --> 00:27:46,414
+<font color="white">You will never eat such dishes again,</font><font color="white"></font>
+
+415
+00:27:46,498 --> 00:27:49,834
+<font color="white">so consider this His Highness' mercy,</font><font color="white">
+<font color="white">allowing you to keep your memory.</font><font color="white"></font></font>
+
+416
+00:27:59,386 --> 00:28:02,972
+<font color="white">MANGUNROK</font><font color="white"></font>
+
+417
+00:28:09,604 --> 00:28:10,688
+<font color="white"><i>Cook Yeon.</i></font><font color="white"></font>
+
+418
+00:28:12,023 --> 00:28:13,525
+<font color="white"><i>Are you still alive?</i></font><font color="white"></font>
+
+419
+00:28:18,738 --> 00:28:23,076
+<font color="white"><i>The chief royal cook</i></font><font color="white">
+<font color="white"><i>greatly misses the hometown</i></font></font><font color="white"></font>
+
+420
+00:28:23,159 --> 00:28:24,911
+<font color="white"><i>she left behind.</i></font><font color="white"></font>
+
+421
+00:28:25,912 --> 00:28:28,164
+<font color="white"><i>How does </i></font><font color="white"><font color="white">"hwanseban,"</font><font color="white"></font><font color="white"><i> meaning</i></font></font><font color="white">
+<font color="white"><i>"food that brings one home," sound?</i></font></font><font color="white"></font>
+
+422
+00:28:28,248 --> 00:28:29,749
+<font color="white">HWANSEBAN</font><font color="white"></font>
+
+423
+00:28:32,919 --> 00:28:34,504
+<font color="white"><i>My dearly beloved,</i></font><font color="white"></font>
+
+424
+00:28:35,588 --> 00:28:36,631
+<font color="white"><i>if…</i></font><font color="white"></font>
+
+425
+00:28:38,133 --> 00:28:39,592
+<font color="white"><i>you were to read this someday,</i></font><font color="white"></font>
+
+426
+00:28:41,302 --> 00:28:42,470
+<font color="white"><i>may you come back</i></font><font color="white"></font>
+
+427
+00:28:43,930 --> 00:28:45,014
+{\an8}<font color="white"><i>to my side.</i></font><font color="white"></font>
+
+428
+00:28:47,058 --> 00:28:48,518
+<font color="white">MANGUNROK</font><font color="white"></font>
+
+429
+00:28:49,102 --> 00:28:50,019
+<font color="white"><i>For then,</i></font><font color="white"></font>
+
+430
+00:28:51,146 --> 00:28:52,272
+<font color="white"><i>I will recognize you</i></font><font color="white"></font>
+
+431
+00:28:53,732 --> 00:28:55,275
+<font color="white"><i>at first glance.</i></font><font color="white"></font>
+
+432
+00:28:56,818 --> 00:28:57,944
+<font color="white"><i>For then,</i></font><font color="white"></font>
+
+433
+00:28:58,903 --> 00:29:00,655
+<font color="white"><i>my heart shall belong to you</i></font><font color="white">
+<font color="white"><i>from the very beginning.</i></font></font><font color="white"></font>
+
+434
+00:29:15,295 --> 00:29:16,504
+<font color="white"><i>You are alive,</i></font><font color="white"></font>
+
+435
+00:29:19,466 --> 00:29:20,383
+<font color="white"><i>Cook Yeon.</i></font><font color="white"></font>
+
+436
+00:29:23,136 --> 00:29:24,471
+<font color="white"><i>That is a great relief.</i></font><font color="white"></font>
+
+437
+00:29:26,931 --> 00:29:28,850
+<font color="white">His Majesty is really alive?</font><font color="white"></font>
+
+438
+00:29:29,809 --> 00:29:31,227
+<font color="white">The situation is not ideal,</font><font color="white"></font>
+
+439
+00:29:32,103 --> 00:29:32,937
+<font color="white">but he is alive.</font><font color="white"></font>
+
+440
+00:29:34,063 --> 00:29:35,940
+<font color="white">I gave him the butterfly ornament,</font><font color="white"></font>
+
+441
+00:29:36,024 --> 00:29:38,985
+<font color="white">so he will know you are alive.</font><font color="white"></font>
+
+442
+00:29:39,068 --> 00:29:40,069
+<font color="white">Then…</font><font color="white"></font>
+
+443
+00:29:41,905 --> 00:29:45,867
+<font color="white">will His Majesty be exiled now?</font><font color="white"></font>
+
+444
+00:29:47,118 --> 00:29:48,620
+<font color="white">How do you know that?</font><font color="white"></font>
+
+445
+00:29:49,662 --> 00:29:51,372
+{\an8}<font color="white">I heard he will be banished.</font><font color="white"></font>
+
+446
+00:29:51,456 --> 00:29:52,499
+{\an8}<font color="white">BANISH: TO SEND A CRIMINAL FAR AWAY</font><font color="white">
+<font color="white">AS PUNISHMENT</font><font color="white"></font></font>
+
+447
+00:29:52,582 --> 00:29:54,667
+{\an8}<font color="white"><i>The events are unfolding</i></font><font color="white">
+<font color="white"><i>just as they did in history,</i></font></font><font color="white"></font>
+
+448
+00:29:54,751 --> 00:29:56,711
+<font color="white"><i>even though</i></font><font color="white">
+<font color="white"><i>he didn't even initiate a purge.</i></font></font><font color="white"></font>
+
+449
+00:29:57,295 --> 00:29:58,463
+<font color="white"><i>At this rate,</i></font><font color="white"></font>
+
+450
+00:29:58,546 --> 00:30:00,924
+<font color="white"><i>he'll die shortly after being exiled.</i></font><font color="white"></font>
+
+451
+00:30:01,925 --> 00:30:03,510
+<font color="white">I heard you came from the future.</font><font color="white"></font>
+
+452
+00:30:06,554 --> 00:30:08,890
+<font color="white">Do you know what happens</font><font color="white">
+<font color="white">after he is exiled?</font><font color="white"></font></font>
+
+453
+00:30:08,973 --> 00:30:10,725
+<font color="white">The records say</font><font color="white"></font>
+
+454
+00:30:10,809 --> 00:30:13,144
+<font color="white">he died shortly afterward.</font><font color="white"></font>
+
+455
+00:30:14,437 --> 00:30:15,438
+<font color="white">I see.</font><font color="white"></font>
+
+456
+00:30:15,522 --> 00:30:18,107
+<font color="white">It may seem like they are showing mercy,</font><font color="white"></font>
+
+457
+00:30:18,191 --> 00:30:20,109
+<font color="white">but who knows what will happen to him</font><font color="white"></font>
+
+458
+00:30:20,735 --> 00:30:21,778
+<font color="white">once he is banished?</font><font color="white"></font>
+
+459
+00:30:22,862 --> 00:30:23,822
+<font color="white">Gong-gil.</font><font color="white"></font>
+
+460
+00:30:24,405 --> 00:30:25,949
+<font color="white">We must save His Majesty, no matter what.</font><font color="white"></font>
+
+461
+00:30:26,032 --> 00:30:27,659
+<font color="white">Will you please help me?</font><font color="white"></font>
+
+462
+00:30:35,041 --> 00:30:36,209
+<font color="white">That damned man.</font><font color="white"></font>
+
+463
+00:30:39,170 --> 00:30:41,297
+<font color="white">-He should be beheaded.</font><font color="white">
+<font color="white">-Indeed.</font><font color="white"></font></font>
+
+464
+00:30:43,883 --> 00:30:45,134
+<font color="white"><i>Though the criminal Yi Heon</i></font><font color="white"></font>
+
+465
+00:30:45,760 --> 00:30:48,137
+<font color="white"><i>ascended the throne</i></font><font color="white">
+<font color="white"><i>by the mandate of the heavens,</i></font></font><font color="white"></font>
+
+466
+00:30:48,221 --> 00:30:50,473
+<font color="white">not only did he neglect his duties,</font><font color="white"></font>
+
+467
+00:30:50,974 --> 00:30:54,185
+<font color="white">but he also persecuted</font><font color="white">
+<font color="white">and executed his subjects without cause.</font><font color="white"></font></font>
+
+468
+00:30:54,269 --> 00:30:55,603
+<font color="white">As if that were not enough,</font><font color="white"></font>
+
+469
+00:30:55,687 --> 00:30:57,814
+<font color="white"><i>he committed the heinous impiety</i></font><font color="white"></font>
+
+470
+00:30:57,897 --> 00:31:00,066
+<font color="white"><i>of murdering</i></font><font color="white">
+<font color="white"><i>the Grand Royal Queen Dowager,</i></font></font><font color="white"></font>
+
+471
+00:31:00,567 --> 00:31:03,820
+<font color="white">and just one day after his dethronement,</font><font color="white">
+<font color="white">he committed treason.</font><font color="white"></font></font>
+
+472
+00:31:04,904 --> 00:31:06,823
+<font color="white">Thus, he is hereby demoted</font><font color="white">
+<font color="white">to the status of a prince as Yeonhuigun</font><font color="white"></font></font>
+
+473
+00:31:07,574 --> 00:31:10,118
+<font color="white"><i>and sentenced to exile in Ganghwa.</i></font><font color="white"></font>
+
+474
+00:31:11,369 --> 00:31:12,203
+<font color="white"><i>I remember.</i></font><font color="white"></font>
+
+475
+00:31:12,287 --> 00:31:13,413
+<font color="white">Yeonhuigun.</font><font color="white"></font>
+
+476
+00:31:13,496 --> 00:31:14,914
+<font color="white">You don't know the tyrant Yeonhuigun?</font><font color="white"></font>
+
+477
+00:31:14,998 --> 00:31:16,207
+<font color="white">The worst tyrant of Joseon.</font><font color="white"></font>
+
+478
+00:31:17,125 --> 00:31:20,336
+<font color="white"><i>How did you know I would like this dish?</i></font><font color="white"></font>
+
+479
+00:31:20,420 --> 00:31:22,380
+<font color="white">I studied Yeonhuigun.</font><font color="white"></font>
+
+480
+00:31:22,463 --> 00:31:24,674
+<font color="white">I'm from the future.</font><font color="white"></font>
+
+481
+00:31:26,467 --> 00:31:27,552
+<font color="white">Yeonhuigun.</font><font color="white"></font>
+
+482
+00:31:30,138 --> 00:31:31,431
+<font color="white">That was me.</font><font color="white"></font>
+
+483
+00:31:33,433 --> 00:31:34,392
+<font color="white"><i>Cook Yeon.</i></font><font color="white"></font>
+
+484
+00:31:35,476 --> 00:31:36,477
+<font color="white"><i>I see now</i></font><font color="white"></font>
+
+485
+00:31:37,353 --> 00:31:40,523
+<font color="white"><i>that you recognized me</i></font><font color="white">
+<font color="white"><i>from the very beginning.</i></font></font><font color="white"></font>
+
+486
+00:31:50,283 --> 00:31:53,411
+<font color="white">You do not look so content.</font><font color="white"></font>
+
+487
+00:31:54,037 --> 00:31:56,956
+<font color="white">It would be crazy of me</font><font color="white">
+<font color="white">to laugh in this situation.</font><font color="white"></font></font>
+
+488
+00:32:00,251 --> 00:32:02,420
+<font color="white">Does that mean I am crazy?</font><font color="white"></font>
+
+489
+00:32:06,215 --> 00:32:09,427
+<font color="white">Your Highness, it is finally over.</font><font color="white"></font>
+
+490
+00:32:09,510 --> 00:32:10,803
+<font color="white">Congratulations.</font><font color="white"></font>
+
+491
+00:32:12,263 --> 00:32:13,389
+<font color="white">A fire is not fully extinguished</font><font color="white"></font>
+
+492
+00:32:13,973 --> 00:32:16,017
+<font color="white">until the last embers are put out.</font><font color="white"></font>
+
+493
+00:32:17,143 --> 00:32:18,561
+<font color="white">We still have something to take care of.</font><font color="white"></font>
+
+494
+00:32:18,645 --> 00:32:20,063
+<font color="white">Do you mean…</font><font color="white"></font>
+
+495
+00:32:20,146 --> 00:32:22,357
+<font color="white">The thought of sparing his life</font><font color="white">
+<font color="white">weighed on my mind.</font><font color="white"></font></font>
+
+496
+00:32:22,440 --> 00:32:24,484
+<font color="white">You are truly very wise.</font><font color="white"></font>
+
+497
+00:32:24,567 --> 00:32:26,903
+<font color="white">Lords Sung and Kim,</font><font color="white">
+<font color="white">please remain in the palace</font><font color="white"></font></font>
+
+498
+00:32:26,986 --> 00:32:28,780
+<font color="white">and watch over our new king.</font><font color="white"></font>
+
+499
+00:32:28,863 --> 00:32:32,617
+<font color="white">-Lord Yoo, please prepare the soldiers.</font><font color="white">
+<font color="white">-I will do as you command.</font><font color="white"></font></font>
+
+500
+00:32:33,409 --> 00:32:35,662
+<font color="white">-Deok-chul.</font><font color="white">
+<font color="white">-Yes, Your Highness.</font><font color="white"></font></font>
+
+501
+00:32:35,745 --> 00:32:37,163
+<font color="white">While I am away,</font><font color="white"></font>
+
+502
+00:32:37,997 --> 00:32:40,750
+<font color="white">make sure to take good care of Her Grace.</font><font color="white"></font>
+
+503
+00:32:40,833 --> 00:32:42,126
+<font color="white">Yes, Your Highness.</font><font color="white"></font>
+
+504
+00:33:06,985 --> 00:33:08,736
+<font color="white">Oh my, my lord.</font><font color="white"></font>
+
+505
+00:33:09,445 --> 00:33:10,488
+<font color="white">Make way!</font><font color="white"></font>
+
+506
+00:33:10,989 --> 00:33:13,741
+<font color="white">We only wish to make a living.</font><font color="white"></font>
+
+507
+00:33:14,492 --> 00:33:15,410
+<font color="white">Step back!</font><font color="white"></font>
+
+508
+00:33:15,493 --> 00:33:16,661
+<font color="white">I said step back!</font><font color="white"></font>
+
+509
+00:33:16,744 --> 00:33:19,122
+<font color="white">You need not be so angry.</font><font color="white"></font>
+
+510
+00:33:19,205 --> 00:33:21,541
+<font color="white">How dare they harm something</font><font color="white">
+<font color="white">that belongs to me?</font><font color="white"></font></font>
+
+511
+00:33:21,624 --> 00:33:23,001
+<font color="white">They should be taught a lesson.</font><font color="white"></font>
+
+512
+00:33:23,084 --> 00:33:24,002
+<font color="white">Make way!</font><font color="white"></font>
+
+513
+00:33:27,338 --> 00:33:28,381
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+514
+00:33:32,969 --> 00:33:34,095
+<font color="white">What are you doing here?</font><font color="white"></font>
+
+515
+00:33:34,178 --> 00:33:35,263
+<font color="white">Don't worry.</font><font color="white"></font>
+
+516
+00:33:35,930 --> 00:33:36,848
+<font color="white">Go.</font><font color="white"></font>
+
+517
+00:33:36,931 --> 00:33:38,141
+<font color="white">Go, now!</font><font color="white"></font>
+
+518
+00:33:40,059 --> 00:33:41,019
+<font color="white">Hang in there.</font><font color="white"></font>
+
+519
+00:33:41,519 --> 00:33:42,895
+<font color="white">You have to stay strong.</font><font color="white"></font>
+
+520
+00:33:43,855 --> 00:33:44,689
+<font color="white">Bang!</font><font color="white"></font>
+
+521
+00:33:46,149 --> 00:33:47,150
+<font color="white">Okay?</font><font color="white"></font>
+
+522
+00:33:47,233 --> 00:33:48,443
+<font color="white">Do not do anything foolish.</font><font color="white"></font>
+
+523
+00:33:48,985 --> 00:33:50,111
+<font color="white">I have a plan of my own.</font><font color="white"></font>
+
+524
+00:33:58,494 --> 00:33:59,537
+<font color="white">Step back!</font><font color="white"></font>
+
+525
+00:33:59,620 --> 00:34:00,621
+<font color="white">Cook Yeon!</font><font color="white"></font>
+
+526
+00:34:03,249 --> 00:34:05,710
+<font color="white">My goodness. All right, we are leaving.</font><font color="white"></font>
+
+527
+00:34:06,461 --> 00:34:07,837
+<font color="white">Hurry along!</font><font color="white"></font>
+
+528
+00:34:07,920 --> 00:34:09,422
+<font color="white">Let us get going.</font><font color="white"></font>
+
+529
+00:34:09,505 --> 00:34:10,965
+<font color="white">-Cook Yeon.</font><font color="white">
+<font color="white">-Hurry!</font><font color="white"></font></font>
+
+530
+00:34:14,260 --> 00:34:15,219
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+531
+00:34:15,887 --> 00:34:16,888
+<font color="white">Cook Yeon…</font><font color="white"></font>
+
+532
+00:34:47,126 --> 00:34:47,960
+<font color="white">Halt.</font><font color="white"></font>
+
+533
+00:34:48,711 --> 00:34:50,129
+<font color="white">-Drag him out!</font><font color="white">
+<font color="white">-Yes, sir!</font><font color="white"></font></font>
+
+534
+00:35:00,348 --> 00:35:01,974
+<font color="white">I will not say much.</font><font color="white"></font>
+
+535
+00:35:02,683 --> 00:35:04,769
+<font color="white">Blame the heavens.</font><font color="white"></font>
+
+536
+00:35:07,480 --> 00:35:08,648
+<font color="white">Of course.</font><font color="white"></font>
+
+537
+00:35:10,483 --> 00:35:12,401
+<font color="white">Just as expected, Uncle.</font><font color="white"></font>
+
+538
+00:35:15,196 --> 00:35:16,030
+<font color="white">Now.</font><font color="white"></font>
+
+539
+00:35:25,706 --> 00:35:27,667
+<font color="white">Your Majesty, are you unharmed?</font><font color="white"></font>
+
+540
+00:35:34,382 --> 00:35:35,591
+<font color="white">You made it in time.</font><font color="white"></font>
+
+541
+00:35:39,512 --> 00:35:40,805
+<font color="white">Here is your royal sword, Your Majesty.</font><font color="white"></font>
+
+542
+00:35:51,399 --> 00:35:53,192
+<font color="white"><i>My first prediction was correct.</i></font><font color="white"></font>
+
+543
+00:35:54,026 --> 00:35:55,695
+<font color="white"><i>My second one will be as well.</i></font><font color="white"></font>
+
+544
+00:35:57,363 --> 00:35:58,406
+<font color="white">You will see.</font><font color="white"></font>
+
+545
+00:35:59,115 --> 00:36:00,408
+<font color="white">I am certain</font><font color="white"></font>
+
+546
+00:36:01,784 --> 00:36:03,494
+<font color="white">my uncle will come to check my dead body.</font><font color="white"></font>
+
+547
+00:36:05,413 --> 00:36:07,456
+<font color="white">Eliminating him then</font><font color="white"></font>
+
+548
+00:36:08,457 --> 00:36:10,459
+<font color="white">is the last thing I can do for Jinmyeong</font><font color="white"></font>
+
+549
+00:36:11,419 --> 00:36:12,670
+<font color="white">as a dethroned king.</font><font color="white"></font>
+
+550
+00:36:25,683 --> 00:36:27,059
+<font color="white">Oh dear.</font><font color="white"></font>
+
+551
+00:36:28,227 --> 00:36:31,731
+<font color="white">I see I overestimated you, Your Majesty.</font><font color="white"></font>
+
+552
+00:36:31,814 --> 00:36:35,276
+<font color="white">I thought you would have</font><font color="white">
+<font color="white">a decent group of followers.</font><font color="white"></font></font>
+
+553
+00:36:35,359 --> 00:36:36,736
+<font color="white">But this is it?</font><font color="white"></font>
+
+554
+00:36:38,613 --> 00:36:40,573
+<font color="white">Unless you have other plans,</font><font color="white"></font>
+
+555
+00:36:41,157 --> 00:36:43,075
+<font color="white">you will die here today.</font><font color="white"></font>
+
+556
+00:36:45,203 --> 00:36:46,162
+<font color="white">Your Majesty!</font><font color="white"></font>
+
+557
+00:36:49,582 --> 00:36:50,666
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+558
+00:36:52,126 --> 00:36:53,794
+<font color="white">I'm here to save you.</font><font color="white"></font>
+
+559
+00:36:53,878 --> 00:36:56,088
+<font color="white">Gong-gil and these men</font><font color="white">
+<font color="white">are here to save you.</font><font color="white"></font></font>
+
+560
+00:36:57,590 --> 00:36:58,466
+<font color="white">Gong-gil.</font><font color="white"></font>
+
+561
+00:36:59,217 --> 00:37:00,343
+<font color="white">Cook Yeon!</font><font color="white"></font>
+
+562
+00:37:00,426 --> 00:37:01,385
+<font color="white">Miss!</font><font color="white"></font>
+
+563
+00:37:02,637 --> 00:37:05,097
+<font color="white">Cook Yeon!</font><font color="white"></font>
+
+564
+00:37:05,181 --> 00:37:06,515
+<font color="white">-Miss!</font><font color="white">
+<font color="white">-Chief Royal Cook!</font><font color="white"></font></font>
+
+565
+00:37:06,599 --> 00:37:08,142
+<font color="white">-Your Majesty!</font><font color="white">
+<font color="white">-Your Majesty!</font><font color="white"></font></font>
+
+566
+00:37:08,643 --> 00:37:09,769
+<font color="white">Gil-geum.</font><font color="white"></font>
+
+567
+00:37:09,852 --> 00:37:11,312
+<font color="white">What are you all doing here?</font><font color="white"></font>
+
+568
+00:37:11,395 --> 00:37:13,856
+<font color="white">Gong-gil told us of the plan.</font><font color="white"></font>
+
+569
+00:37:13,940 --> 00:37:14,815
+<font color="white">What?</font><font color="white"></font>
+
+570
+00:37:17,235 --> 00:37:18,486
+<font color="white">All right then.</font><font color="white"></font>
+
+571
+00:37:19,070 --> 00:37:22,490
+<font color="white">Let us have some fun!</font><font color="white"></font>
+
+572
+00:37:22,573 --> 00:37:25,660
+<font color="white">Let us go!</font><font color="white"></font>
+
+573
+00:37:28,579 --> 00:37:31,624
+<font color="white">The royal kitchen cooks and jesters.</font><font color="white"></font>
+
+574
+00:37:31,707 --> 00:37:33,876
+<font color="white">What a useless bunch of fools.</font><font color="white"></font>
+
+575
+00:37:44,971 --> 00:37:45,805
+<font color="white">Archers!</font><font color="white"></font>
+
+576
+00:37:49,058 --> 00:37:50,935
+<font color="white">Shields!</font><font color="white"></font>
+
+577
+00:37:57,275 --> 00:37:58,109
+<font color="white">Fire!</font><font color="white"></font>
+
+578
+00:38:03,406 --> 00:38:04,740
+<font color="white">Fire!</font><font color="white"></font>
+
+579
+00:38:20,840 --> 00:38:21,882
+<font color="white">Now!</font><font color="white"></font>
+
+580
+00:38:23,592 --> 00:38:25,136
+<font color="white">Strike down the rebels!</font><font color="white"></font>
+
+581
+00:39:07,970 --> 00:39:09,096
+<font color="white">Oh my, miss!</font><font color="white"></font>
+
+582
+00:39:10,473 --> 00:39:12,892
+<font color="white">Those damned bastards.</font><font color="white"></font>
+
+583
+00:39:12,975 --> 00:39:14,935
+<font color="white">Spears! Forward!</font><font color="white"></font>
+
+584
+00:39:32,953 --> 00:39:34,955
+<font color="white">-Step back!</font><font color="white">
+<font color="white">-Stay away!</font><font color="white"></font></font>
+
+585
+00:39:35,039 --> 00:39:36,415
+<font color="white">-</font><font color="white"><font color="white"><i>Gochogaru</i></font></font><font color="white"><font color="white">!</font><font color="white"></font>
+<font color="white">-Cook Sim!</font><font color="white"></font></font>
+
+586
+00:39:36,499 --> 00:39:38,334
+<font color="white">Throw the </font><font color="white"><font color="white"><i>gochogaru</i></font></font><font color="white"><font color="white">!</font><font color="white"></font></font>
+
+587
+00:40:00,731 --> 00:40:02,316
+<font color="white">Cook Yeon!</font><font color="white"></font>
+
+588
+00:40:02,400 --> 00:40:03,734
+<font color="white">I am here!</font><font color="white"></font>
+
+589
+00:40:07,071 --> 00:40:07,988
+<font color="white">Am I late?</font><font color="white"></font>
+
+590
+00:40:08,072 --> 00:40:11,075
+<font color="white">No. You're right on time.</font><font color="white"></font>
+
+591
+00:40:11,158 --> 00:40:14,078
+<font color="white">I will get to use these</font><font color="white">
+<font color="white">to my heart's content.</font><font color="white"></font></font>
+
+592
+00:40:14,161 --> 00:40:16,664
+<font color="white"><i>Su</i></font><font color="white"><font color="white"> for "hand," and </font><font color="white"></font><font color="white"><i>tu</i></font></font><font color="white"><font color="white"> for "throw."</font><font color="white"></font></font>
+
+593
+00:40:16,747 --> 00:40:18,749
+<font color="white">Behold, </font><font color="white"><font color="white"><i>sututan</i></font></font><font color="white"><font color="white">, you scoundrels!</font><font color="white"></font></font>
+
+594
+00:40:54,243 --> 00:40:56,620
+<font color="white">Your Highness, we must retreat for now.</font><font color="white"></font>
+
+595
+00:40:57,204 --> 00:40:58,038
+<font color="white">Those damned…</font><font color="white"></font>
+
+596
+00:40:58,706 --> 00:41:01,459
+<font color="white">All because of that</font><font color="white">
+<font color="white">wretched chief royal cook again!</font><font color="white"></font></font>
+
+597
+00:41:12,303 --> 00:41:13,512
+<font color="white">Miss!</font><font color="white"></font>
+
+598
+00:41:55,971 --> 00:41:58,015
+<font color="white">-We won!</font><font color="white">
+<font color="white">-We won!</font><font color="white"></font></font>
+
+599
+00:41:58,098 --> 00:42:00,559
+<font color="white">-We won!</font><font color="white">
+<font color="white">-We won!</font><font color="white"></font></font>
+
+600
+00:42:00,643 --> 00:42:01,977
+<font color="white">It is not over yet.</font><font color="white"></font>
+
+601
+00:42:02,645 --> 00:42:04,104
+<font color="white">Capture Grand Prince Jesan!</font><font color="white"></font>
+
+602
+00:42:04,188 --> 00:42:05,439
+<font color="white">Heon!</font><font color="white"></font>
+
+603
+00:42:11,946 --> 00:42:13,197
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+604
+00:42:13,781 --> 00:42:15,282
+<font color="white">Do you remember</font><font color="white"></font>
+
+605
+00:42:15,366 --> 00:42:18,285
+<font color="white">where we drank together</font><font color="white">
+<font color="white">before you ascended the throne?</font><font color="white"></font></font>
+
+606
+00:42:19,245 --> 00:42:20,663
+<font color="white">Wolyeongru.</font><font color="white"></font>
+
+607
+00:42:20,746 --> 00:42:22,039
+<font color="white">Let us meet there.</font><font color="white"></font>
+
+608
+00:42:22,122 --> 00:42:24,041
+<font color="white">If you do not come alone…</font><font color="white"></font>
+
+609
+00:42:27,753 --> 00:42:29,380
+<font color="white">the chief royal cook will die.</font><font color="white"></font>
+
+610
+00:42:35,261 --> 00:42:37,304
+<font color="white">How dare that damned bastard</font><font color="white">
+<font color="white">take a woman hostage?</font><font color="white"></font></font>
+
+611
+00:42:40,683 --> 00:42:42,434
+<font color="white">Your Majesty, I will go save her.</font><font color="white"></font>
+
+612
+00:42:43,185 --> 00:42:44,061
+<font color="white">I will go as well!</font><font color="white"></font>
+
+613
+00:42:44,144 --> 00:42:45,646
+<font color="white">-Me too!</font><font color="white">
+<font color="white">-Me too!</font><font color="white"></font></font>
+
+614
+00:42:45,729 --> 00:42:46,772
+<font color="white">Please let us join!</font><font color="white"></font>
+
+615
+00:42:46,855 --> 00:42:48,691
+<font color="white">Miss!</font><font color="white"></font>
+
+616
+00:42:50,776 --> 00:42:52,403
+<font color="white">I am the one my uncle wants.</font><font color="white"></font>
+
+617
+00:42:53,279 --> 00:42:54,738
+<font color="white">-Your Majesty.</font><font color="white">
+<font color="white">-Your Majesty, you cannot go.</font><font color="white"></font></font>
+
+618
+00:42:55,322 --> 00:42:56,156
+<font color="white">It is dangerous!</font><font color="white"></font>
+
+619
+00:42:57,074 --> 00:42:59,410
+<font color="white">Do not worry. I will return.</font><font color="white"></font>
+
+620
+00:43:00,119 --> 00:43:01,537
+<font color="white">While I save the chief royal cook,</font><font color="white"></font>
+
+621
+00:43:01,620 --> 00:43:03,497
+<font color="white">you all must eliminate</font><font color="white">
+<font color="white">the rest of my uncle's men</font><font color="white"></font></font>
+
+622
+00:43:04,039 --> 00:43:05,291
+<font color="white">and reclaim the palace.</font><font color="white"></font>
+
+623
+00:43:05,874 --> 00:43:06,709
+<font color="white">Your Majesty.</font><font color="white"></font>
+
+624
+00:43:07,793 --> 00:43:11,171
+<font color="white">-No, Your Majesty!</font><font color="white">
+<font color="white">-Your Majesty!</font><font color="white"></font></font>
+
+625
+00:43:11,255 --> 00:43:12,339
+<font color="white">Miss!</font><font color="white"></font>
+
+626
+00:43:13,340 --> 00:43:15,843
+<font color="white"><i>Attack!</i></font><font color="white"></font>
+
+627
+00:43:18,887 --> 00:43:22,141
+{\an8}<font color="white"><i>Lord Sung. We received word</i></font><font color="white">
+<font color="white"><i>that Grand Prince Jesan was defeated.</i></font></font><font color="white"></font>
+
+628
+00:43:22,224 --> 00:43:25,227
+{\an8}<font color="white"><i>What? His troops were annihilated?</i></font><font color="white"></font>
+
+629
+00:43:27,896 --> 00:43:30,107
+{\an8}<font color="white"><i>Leave the rest to me and go!</i></font><font color="white"></font>
+
+630
+00:43:30,190 --> 00:43:32,359
+<font color="white"><i>We are heading to Gangnyeongjeon!</i></font><font color="white"></font>
+
+631
+00:43:36,322 --> 00:43:40,326
+<font color="white">Are you not the assassin</font><font color="white">
+<font color="white">from Salgoji Forest?</font><font color="white"></font></font>
+
+632
+00:43:41,201 --> 00:43:43,370
+<font color="white">Then why did you side with the king?</font><font color="white"></font>
+
+633
+00:43:43,454 --> 00:43:46,123
+<font color="white">Because what you lot were doing</font><font color="white"></font>
+
+634
+00:43:46,206 --> 00:43:47,416
+<font color="white">was more foul than filth.</font><font color="white"></font>
+
+635
+00:43:55,716 --> 00:43:57,343
+<font color="white"><i>I will not die like this.</i></font><font color="white"></font>
+
+636
+00:43:57,968 --> 00:43:59,178
+<font color="white"><i>Not like this!</i></font><font color="white"></font>
+
+637
+00:44:02,723 --> 00:44:03,724
+<font color="white"><i>Your Highness.</i></font><font color="white"></font>
+
+638
+00:44:04,350 --> 00:44:08,479
+<font color="white"><i>What happened to the world</i></font><font color="white">
+<font color="white"><i>you promised us?</i></font></font><font color="white"></font>
+
+639
+00:44:09,772 --> 00:44:11,106
+<font color="white"><i>Do not stand back!</i></font><font color="white"></font>
+
+640
+00:44:11,190 --> 00:44:13,233
+<font color="white"><i>Strike down the rebels!</i></font><font color="white"></font>
+
+641
+00:44:27,790 --> 00:44:28,791
+<font color="white"><i>Your Majesty.</i></font><font color="white"></font>
+
+642
+00:44:29,333 --> 00:44:31,168
+<font color="white"><i>Please return safely.</i></font><font color="white"></font>
+
+643
+00:44:31,669 --> 00:44:34,880
+<font color="white"><i>I cannot believe that the palace</i></font><font color="white">
+<font color="white"><i>was reclaimed so easily.</i></font></font><font color="white"></font>
+
+644
+00:44:35,631 --> 00:44:39,510
+<font color="white"><i>We greatly underestimated</i></font><font color="white">
+<font color="white"><i>the dethroned king.</i></font></font><font color="white"></font>
+
+645
+00:44:46,684 --> 00:44:49,561
+{\an8}<font color="white">I yearned for a reign of peace.</font><font color="white"></font>
+
+646
+00:44:51,230 --> 00:44:54,817
+{\an8}<font color="white">But it was nothing but a fleeting dream!</font><font color="white"></font>
+
+647
+00:44:59,071 --> 00:45:01,198
+<font color="white"><i>Your Highness…</i></font><font color="white"></font>
+
+648
+00:45:12,709 --> 00:45:14,044
+<font color="white">Is anyone there?</font><font color="white"></font>
+
+649
+00:45:38,235 --> 00:45:40,112
+<font color="white">Your Grace.</font><font color="white"></font>
+
+650
+00:45:42,489 --> 00:45:43,323
+<font color="white">You…</font><font color="white"></font>
+
+651
+00:45:44,241 --> 00:45:45,200
+<font color="white">You are…</font><font color="white"></font>
+
+652
+00:45:45,284 --> 00:45:47,870
+<font color="white">I am here to take revenge for my sister.</font><font color="white"></font>
+
+653
+00:45:48,620 --> 00:45:49,496
+<font color="white">And also…</font><font color="white"></font>
+
+654
+00:45:51,165 --> 00:45:54,877
+<font color="white">for all the women you used then discarded.</font><font color="white"></font>
+
+655
+00:45:56,587 --> 00:45:58,380
+<font color="white"><i>One who bears a sword with a grin</i></font><font color="white"></font>
+
+656
+00:45:58,464 --> 00:46:00,966
+<font color="white">will eventually be struck by it.</font><font color="white"></font>
+
+657
+00:46:05,345 --> 00:46:08,515
+<font color="white">I will never beg for my life</font><font color="white">
+<font color="white">to you lowly scoundrel.</font><font color="white"></font></font>
+
+658
+00:46:08,599 --> 00:46:10,350
+<font color="white">You wench!</font><font color="white"></font>
+
+659
+00:46:11,643 --> 00:46:14,396
+<font color="white">Do you know how many lives you have taken?</font><font color="white"></font>
+
+660
+00:46:19,610 --> 00:46:22,362
+<font color="white">I am but a jester, just like yourself.</font><font color="white"></font>
+
+661
+00:46:23,363 --> 00:46:24,364
+<font color="white">Do not be ridiculous.</font><font color="white"></font>
+
+662
+00:46:26,241 --> 00:46:29,369
+<font color="white">You have no right</font><font color="white">
+<font color="white">to call yourself a jester.</font><font color="white"></font></font>
+
+663
+00:46:34,374 --> 00:46:36,877
+<font color="white">That is not for you to decide.</font><font color="white"></font>
+
+664
+00:46:55,646 --> 00:46:56,688
+<font color="white">This…</font><font color="white"></font>
+
+665
+00:46:59,191 --> 00:47:01,109
+<font color="white">is for my sister.</font><font color="white"></font>
+
+666
+00:47:58,375 --> 00:48:01,461
+<font color="white">It is all over, Chief Royal Cook.</font><font color="white"></font>
+
+667
+00:48:07,801 --> 00:48:09,177
+<font color="white">This time, for once,</font><font color="white"></font>
+
+668
+00:48:11,013 --> 00:48:12,931
+<font color="white">I stand with His Majesty.</font><font color="white"></font>
+
+669
+00:48:27,779 --> 00:48:29,573
+<font color="white">WOLYEONGRU</font><font color="white"></font>
+
+670
+00:48:44,046 --> 00:48:45,505
+<font color="white">I knew he would come.</font><font color="white"></font>
+
+671
+00:48:47,174 --> 00:48:50,552
+<font color="white">The love that makes him</font><font color="white">
+<font color="white">do anything for you.</font><font color="white"></font></font>
+
+672
+00:48:51,136 --> 00:48:52,679
+<font color="white">It is so very touching.</font><font color="white"></font>
+
+673
+00:48:53,305 --> 00:48:56,850
+<font color="white">Will having company on one's way to hell</font><font color="white">
+<font color="white">make the journey more pleasurable?</font><font color="white"></font></font>
+
+674
+00:49:13,116 --> 00:49:14,159
+<font color="white">I see you are unharmed.</font><font color="white"></font>
+
+675
+00:49:14,826 --> 00:49:15,702
+<font color="white">That is a relief.</font><font color="white"></font>
+
+676
+00:49:30,092 --> 00:49:31,134
+<font color="white">Step aside.</font><font color="white"></font>
+
+677
+00:49:40,560 --> 00:49:41,520
+<font color="white">Uncle.</font><font color="white"></font>
+
+678
+00:49:43,105 --> 00:49:45,857
+<font color="white">You took my cook</font><font color="white">
+<font color="white">that even the Ming could not take.</font><font color="white"></font></font>
+
+679
+00:49:45,941 --> 00:49:47,651
+<font color="white">Are you prepared to face the consequences?</font><font color="white"></font>
+
+680
+00:49:56,910 --> 00:49:59,663
+<font color="white">Did you yourself come here prepared?</font><font color="white"></font>
+
+681
+00:50:00,914 --> 00:50:03,792
+<font color="white">Let us see if you can reach me.</font><font color="white"></font>
+
+682
+00:50:05,585 --> 00:50:06,920
+<font color="white">I will make you come to me.</font><font color="white"></font>
+
+683
+00:50:19,725 --> 00:50:20,767
+{\an8}<font color="white">MANGUNROK</font><font color="white"></font>
+
+684
+00:50:27,482 --> 00:50:28,358
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+685
+00:50:55,969 --> 00:50:57,345
+<font color="white">Not bad.</font><font color="white"></font>
+
+686
+00:51:30,128 --> 00:51:31,463
+<font color="white">Your Majesty!</font><font color="white"></font>
+
+687
+00:51:32,130 --> 00:51:32,964
+<font color="white">Cook Yeon!</font><font color="white"></font>
+
+688
+00:51:35,258 --> 00:51:37,469
+<font color="white">Cook Yeon! Get away from here!</font><font color="white"></font>
+
+689
+00:51:37,552 --> 00:51:38,428
+<font color="white">Hurry!</font><font color="white"></font>
+
+690
+00:51:40,680 --> 00:51:41,723
+<font color="white">No.</font><font color="white"></font>
+
+691
+00:51:42,224 --> 00:51:43,391
+<font color="white">I can't go on my own.</font><font color="white"></font>
+
+692
+00:51:43,475 --> 00:51:44,726
+<font color="white">Do not worry about me.</font><font color="white"></font>
+
+693
+00:51:44,810 --> 00:51:45,727
+<font color="white">Go!</font><font color="white"></font>
+
+694
+00:51:49,815 --> 00:51:53,109
+{\an8}<font color="white">MANGUNROK</font><font color="white"></font>
+
+695
+00:51:57,781 --> 00:51:58,698
+<font color="white">No way.</font><font color="white"></font>
+
+696
+00:52:00,075 --> 00:52:01,117
+<font color="white">Is this </font><font color="white"><font color="white"><i>Mangunrok</i></font></font><font color="white"><font color="white">?</font><font color="white"></font></font>
+
+697
+00:52:07,332 --> 00:52:08,166
+<font color="white"><i>Next</i></font><font color="white"></font>
+
+698
+00:52:09,292 --> 00:52:10,418
+<font color="white"><i>is the potage.</i></font><font color="white"></font>
+
+699
+00:52:11,878 --> 00:52:13,588
+<font color="white">"Mangunrok"</font><font color="white"><font color="white"><i>?</i></font></font><font color="white"></font>
+
+700
+00:52:14,172 --> 00:52:15,465
+<font color="white">They're recipes.</font><font color="white"></font>
+
+701
+00:52:15,966 --> 00:52:18,051
+<font color="white"><i>Today's special dinner menu</i></font><font color="white"></font>
+
+702
+00:52:18,134 --> 00:52:19,511
+<font color="white"><i>is </i></font><font color="white"><font color="white">doenjang</font><font color="white"></font><font color="white"><i> pasta.</i></font></font><font color="white"></font>
+
+703
+00:52:20,053 --> 00:52:24,182
+<font color="white"><i>The dish I prepared today</i></font><font color="white">
+<font color="white"><i>is a German dish called schnitzel.</i></font></font><font color="white"></font>
+
+704
+00:52:24,683 --> 00:52:28,228
+<font color="white"><i>It is crunchy on the outside,</i></font><font color="white">
+<font color="white"><i>but moist and chewy on the inside.</i></font></font><font color="white"></font>
+
+705
+00:52:28,311 --> 00:52:31,982
+<font color="white"><i>These are the foods</i></font><font color="white">
+<font color="white"><i>I made for His Majesty.</i></font></font><font color="white"></font>
+
+706
+00:52:35,610 --> 00:52:37,279
+<font color="white"><i>I used butter instead of sesame oil.</i></font><font color="white"></font>
+
+707
+00:52:37,362 --> 00:52:38,989
+<font color="white"><i>It is just barley rice.</i></font><font color="white"></font>
+
+708
+00:52:40,782 --> 00:52:42,200
+<font color="white">Why is this page torn?</font><font color="white"></font>
+
+709
+00:52:42,284 --> 00:52:44,119
+<font color="white">HWANSEBAN</font><font color="white"></font>
+
+710
+00:52:51,543 --> 00:52:53,712
+<font color="white">"My dearly beloved…"</font><font color="white"></font>
+
+711
+00:52:53,795 --> 00:52:55,088
+<font color="white"><i>My dearly beloved,</i></font><font color="white"></font>
+
+712
+00:52:55,964 --> 00:52:58,383
+<font color="white"><i>if you were to read this someday…</i></font><font color="white"></font>
+
+713
+00:52:58,466 --> 00:53:00,677
+<font color="white">"…may you come back…"</font><font color="white"></font>
+
+714
+00:53:00,760 --> 00:53:01,845
+<font color="white"><i>…may you come back</i></font><font color="white"></font>
+
+715
+00:53:02,470 --> 00:53:03,930
+<font color="white"><i>to my side.</i></font><font color="white"></font>
+
+716
+00:53:05,181 --> 00:53:06,308
+<font color="white">I don't believe it.</font><font color="white"></font>
+
+717
+00:53:07,726 --> 00:53:09,227
+<font color="white"><i>Mangunrok </i></font><font color="white"><font color="white">was written</font><font color="white"></font></font>
+
+718
+00:53:10,478 --> 00:53:11,605
+<font color="white">by His Majesty?</font><font color="white"></font>
+
+719
+00:53:19,237 --> 00:53:21,531
+<font color="white">-Do not just stand there. Get that wench!</font><font color="white">
+<font color="white">-Yes, Your Highness!</font><font color="white"></font></font>
+
+720
+00:53:34,002 --> 00:53:35,045
+<font color="white">Uncle.</font><font color="white"></font>
+
+721
+00:53:36,379 --> 00:53:38,673
+<font color="white">It is not too late to sheathe your sword.</font><font color="white"></font>
+
+722
+00:53:39,716 --> 00:53:41,801
+<font color="white">It is your great fortune</font><font color="white">
+<font color="white">that you have escaped death</font><font color="white"></font></font>
+
+723
+00:53:41,885 --> 00:53:43,261
+<font color="white">time and time again.</font><font color="white"></font>
+
+724
+00:53:45,430 --> 00:53:46,932
+<font color="white">It is retribution for your sins</font><font color="white"></font>
+
+725
+00:53:47,515 --> 00:53:48,892
+<font color="white">to die by my sword.</font><font color="white"></font>
+
+726
+00:53:48,975 --> 00:53:50,477
+<font color="white">Uncle!</font><font color="white"></font>
+
+727
+00:53:52,646 --> 00:53:54,898
+<font color="white">Power you cannot control</font><font color="white">
+<font color="white">is nothing but a poison!</font><font color="white"></font></font>
+
+728
+00:54:05,867 --> 00:54:06,701
+<font color="white">No!</font><font color="white"></font>
+
+729
+00:54:31,017 --> 00:54:32,102
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+730
+00:54:33,478 --> 00:54:35,522
+<font color="white">No.</font><font color="white"></font>
+
+731
+00:54:35,605 --> 00:54:37,440
+<font color="white">Cook Yeon!</font><font color="white"></font>
+
+732
+00:55:00,088 --> 00:55:01,006
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+733
+00:55:07,512 --> 00:55:09,806
+<font color="white">Your Majesty…</font><font color="white"></font>
+
+734
+00:55:10,932 --> 00:55:12,058
+<font color="white">Do not speak.</font><font color="white"></font>
+
+735
+00:55:13,727 --> 00:55:14,644
+<font color="white">I actually…</font><font color="white"></font>
+
+736
+00:55:17,564 --> 00:55:20,066
+<font color="white">didn't want to leave.</font><font color="white"></font>
+
+737
+00:55:21,234 --> 00:55:22,610
+<font color="white">Where would you dare leave</font><font color="white"></font>
+
+738
+00:55:23,778 --> 00:55:25,155
+<font color="white">without my permission?</font><font color="white"></font>
+
+739
+00:55:47,761 --> 00:55:48,887
+<font color="white">I love you,</font><font color="white"></font>
+
+740
+00:55:49,971 --> 00:55:51,014
+<font color="white">Your Majesty.</font><font color="white"></font>
+
+741
+00:56:01,316 --> 00:56:02,317
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+742
+00:56:03,735 --> 00:56:04,736
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+743
+00:56:05,779 --> 00:56:07,781
+<font color="white">I beg of you. Please open your eyes.</font><font color="white"></font>
+
+744
+00:56:10,825 --> 00:56:12,827
+<font color="white">Please!</font><font color="white"></font>
+
+745
+00:56:26,633 --> 00:56:30,011
+{\an8}<font color="white">HWANSEBAN</font><font color="white"></font>
+
+746
+00:56:30,762 --> 00:56:32,847
+<font color="white">Please open your eyes.</font><font color="white"></font>
+
+747
+00:56:37,560 --> 00:56:38,520
+<font color="white">Please…</font><font color="white"></font>
+
+748
+00:56:40,772 --> 00:56:41,815
+<font color="white">Please…</font><font color="white"></font>
+
+749
+00:56:46,111 --> 00:56:47,070
+<font color="white">No…</font><font color="white"></font>
+
+750
+00:56:47,153 --> 00:56:48,238
+<font color="white">No.</font><font color="white"></font>
+
+751
+00:56:50,073 --> 00:56:50,990
+<font color="white">Please, no…</font><font color="white"></font>
+
+752
+00:56:52,200 --> 00:56:53,159
+<font color="white">No…</font><font color="white"></font>
+
+753
+00:56:57,956 --> 00:56:58,832
+<font color="white">Please.</font><font color="white"></font>
+
+754
+00:56:59,791 --> 00:57:01,668
+<font color="white">No.</font><font color="white"></font>
+
+755
+00:57:08,883 --> 00:57:10,593
+<font color="white">No, Cook Yeon…</font><font color="white"></font>
+
+756
+00:57:28,403 --> 00:57:31,281
+<font color="white">The </font><font color="white"><font color="white"><i>Mangunrok</i></font></font><font color="white"><font color="white"> she desperately searched for</font><font color="white"></font></font>
+
+757
+00:57:32,407 --> 00:57:34,617
+<font color="white">was my journal.</font><font color="white"></font>
+
+758
+00:57:38,746 --> 00:57:40,540
+<font color="white">Why now?</font><font color="white"></font>
+
+759
+00:57:41,875 --> 00:57:43,334
+<font color="white">Why?</font><font color="white"></font>
+
+760
+00:57:45,545 --> 00:57:46,671
+<font color="white">Why?</font><font color="white"></font>
+
+761
+00:58:31,508 --> 00:58:32,634
+<font color="white">No.</font><font color="white"></font>
+
+762
+00:58:49,108 --> 00:58:50,276
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+763
+00:58:54,697 --> 00:58:56,699
+<font color="white">Cook Yeon!</font><font color="white"></font>
+
+764
+00:59:10,380 --> 00:59:13,091
+<font color="white">Wherever you are,</font><font color="white"></font>
+
+765
+00:59:13,633 --> 00:59:15,093
+<font color="white">I will find you.</font><font color="white"></font>
+
+766
+00:59:20,765 --> 00:59:23,601
+<font color="white">I will send you along with her!</font><font color="white"></font>
+
+767
+00:59:52,922 --> 00:59:53,798
+<font color="white">Heon…</font><font color="white"></font>
+
+768
+00:59:54,465 --> 00:59:56,384
+<font color="white">I should have been</font><font color="white"></font>
+
+769
+00:59:57,176 --> 00:59:58,469
+<font color="white">the king of Joseon.</font><font color="white"></font>
+
+770
+00:59:59,887 --> 01:00:00,847
+<font color="white">Uncle.</font><font color="white"></font>
+
+771
+01:00:03,057 --> 01:00:05,685
+<font color="white">Please go in peace.</font><font color="white"></font>
+
+772
+01:00:35,048 --> 01:00:36,007
+<font color="white"><i>Your Majesty.</i></font><font color="white"></font>
+
+773
+01:00:36,883 --> 01:00:39,218
+<font color="white"><i>Please don't forget your promise</i></font><font color="white"></font>
+
+774
+01:00:39,927 --> 01:00:41,095
+<font color="white"><i>to find me.</i></font><font color="white"></font>
+
+775
+01:00:54,317 --> 01:00:55,985
+<font color="white">WOORI UNIVERSITY HOSPITAL</font><font color="white"></font>
+
+776
+01:01:15,296 --> 01:01:16,798
+<font color="white">No!</font><font color="white"></font>
+
+777
+01:01:22,720 --> 01:01:23,805
+<font color="white"><i>Where am I?</i></font><font color="white"></font>
+
+778
+01:01:25,556 --> 01:01:26,391
+<font color="white"><i>A hospital?</i></font><font color="white"></font>
+
+779
+01:01:27,934 --> 01:01:29,477
+<font color="white"><i>Am I back?</i></font><font color="white"></font>
+
+780
+01:01:37,402 --> 01:01:38,611
+<font color="white"><i>This wound…</i></font><font color="white"></font>
+
+781
+01:01:39,612 --> 01:01:40,655
+<font color="white"><i>It wasn't a dream.</i></font><font color="white"></font>
+
+782
+01:01:40,738 --> 01:01:42,532
+<font color="white"><i>Then what about His Majesty?</i></font><font color="white"></font>
+
+783
+01:01:42,615 --> 01:01:43,866
+<font color="white"><i>What happened to him?</i></font><font color="white"></font>
+
+784
+01:01:44,534 --> 01:01:45,535
+<font color="white"><i>No!</i></font><font color="white"></font>
+
+785
+01:01:48,329 --> 01:01:49,414
+<font color="white">Mangunrok.</font><font color="white"></font>
+
+786
+01:01:50,665 --> 01:01:51,541
+<font color="white"><i>Where is it?</i></font><font color="white"></font>
+
+787
+01:01:58,131 --> 01:01:59,590
+<font color="white"><i>I have to go back.</i></font><font color="white"></font>
+
+788
+01:02:09,225 --> 01:02:10,059
+<font color="white">Ji-young.</font><font color="white"></font>
+
+789
+01:02:13,354 --> 01:02:14,355
+<font color="white">You're awake.</font><font color="white"></font>
+
+790
+01:02:15,273 --> 01:02:17,066
+<font color="white">Dad.</font><font color="white"></font>
+
+791
+01:02:17,150 --> 01:02:19,736
+<font color="white">Do you know how worried I was?</font><font color="white"></font>
+
+792
+01:02:20,778 --> 01:02:21,988
+<font color="white"><i>Dad.</i></font><font color="white"></font>
+
+793
+01:02:24,574 --> 01:02:27,368
+<font color="white"><i>Just a moment. Are you all right?</i></font><font color="white"></font>
+
+794
+01:02:27,452 --> 01:02:29,704
+<font color="white"><i>You can't move around all of a sudden.</i></font><font color="white"></font>
+
+795
+01:02:44,510 --> 01:02:45,511
+<font color="white">Ji-young.</font><font color="white"></font>
+
+796
+01:02:46,095 --> 01:02:49,265
+<font color="white">Stay home and rest</font><font color="white">
+<font color="white">while I get some groceries, okay?</font><font color="white"></font></font>
+
+797
+01:02:49,348 --> 01:02:50,725
+<font color="white">-Okay.</font><font color="white">
+<font color="white">-I'll be quick.</font><font color="white"></font></font>
+
+798
+01:03:18,920 --> 01:03:20,630
+{\an8}<font color="white">THE REAL BASIC COOKBOOK</font><font color="white"></font>
+
+799
+01:03:36,771 --> 01:03:37,855
+<font color="white"><i>Cook Yeon!</i></font><font color="white"></font>
+
+800
+01:03:37,939 --> 01:03:39,232
+<font color="white">Get away from here!</font><font color="white"></font>
+
+801
+01:03:39,315 --> 01:03:42,068
+<font color="white">No. I can't go on my own.</font><font color="white"></font>
+
+802
+01:03:42,151 --> 01:03:43,444
+<font color="white">Do not worry about me.</font><font color="white"></font>
+
+803
+01:03:43,528 --> 01:03:44,570
+<font color="white">Go!</font><font color="white"></font>
+
+804
+01:03:47,156 --> 01:03:48,032
+<font color="white"><i>No!</i></font><font color="white"></font>
+
+805
+01:03:49,909 --> 01:03:51,202
+<font color="white"><i>No. Cook Yeon.</i></font><font color="white"></font>
+
+806
+01:03:52,453 --> 01:03:53,496
+<font color="white"><i>Cook Yeon.</i></font><font color="white"></font>
+
+807
+01:03:54,372 --> 01:03:55,373
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+808
+01:03:55,957 --> 01:03:57,875
+<font color="white">I beg of you. Please open your eyes.</font><font color="white"></font>
+
+809
+01:04:00,586 --> 01:04:02,171
+<font color="white"><i>Please!</i></font><font color="white"></font>
+
+810
+01:04:07,677 --> 01:04:08,678
+<font color="white">No…</font><font color="white"></font>
+
+811
+01:04:27,780 --> 01:04:28,865
+<font color="white">YEONHUIGUN</font><font color="white"></font>
+
+812
+01:04:35,371 --> 01:04:36,372
+<font color="white">YEONHUIGUN</font><font color="white"></font>
+
+813
+01:04:37,582 --> 01:04:38,416
+{\an8}<font color="white">FOOD EQUALS POLITICS…</font><font color="white"></font>
+
+814
+01:04:38,499 --> 01:04:39,333
+<font color="white">DETHRONED KING OF JOSEON</font><font color="white"></font>
+
+815
+01:04:40,042 --> 01:04:43,254
+<font color="white">"Yeonhuigun's body was never found"?</font><font color="white"></font>
+
+816
+01:04:43,963 --> 01:04:45,590
+<font color="white"><i>"Yeonhuigun went missing"?</i></font><font color="white"></font>
+
+817
+01:04:46,591 --> 01:04:47,925
+<font color="white">History changed.</font><font color="white"></font>
+
+818
+01:04:50,803 --> 01:04:51,679
+<font color="white">I might</font><font color="white"></font>
+
+819
+01:04:52,513 --> 01:04:54,807
+<font color="white">be able to meet him again if I go back.</font><font color="white"></font>
+
+820
+01:04:58,769 --> 01:04:59,729
+<font color="white"><i>Give me your word.</i></font><font color="white"></font>
+
+821
+01:05:01,272 --> 01:05:02,356
+<font color="white">Promise me…</font><font color="white"></font>
+
+822
+01:05:04,275 --> 01:05:05,860
+<font color="white">that you will come back to me.</font><font color="white"></font>
+
+823
+01:05:08,905 --> 01:05:09,906
+<font color="white">MANGUNROK</font><font color="white"></font>
+
+824
+01:05:14,201 --> 01:05:15,786
+<font color="white">"My dearly beloved,</font><font color="white"></font>
+
+825
+01:05:16,579 --> 01:05:18,956
+<font color="white">if you were to read this someday,</font><font color="white"></font>
+
+826
+01:05:20,124 --> 01:05:22,168
+<font color="white">may you come back to my side."</font><font color="white"></font>
+
+827
+01:05:33,471 --> 01:05:34,388
+<font color="white">No.</font><font color="white"></font>
+
+828
+01:05:37,475 --> 01:05:39,143
+<font color="white">"My dearly beloved,</font><font color="white"></font>
+
+829
+01:05:40,186 --> 01:05:41,145
+<font color="white">if…</font><font color="white"></font>
+
+830
+01:05:42,772 --> 01:05:44,982
+<font color="white">you were to read this someday,</font><font color="white"></font>
+
+831
+01:05:45,816 --> 01:05:47,109
+<font color="white">may you</font><font color="white"></font>
+
+832
+01:05:48,235 --> 01:05:49,445
+<font color="white">come back to my side."</font><font color="white"></font>
+
+833
+01:06:13,177 --> 01:06:14,553
+<font color="white">It's not working.</font><font color="white"></font>
+
+834
+01:06:16,097 --> 01:06:17,306
+<font color="white">Why won't it work?</font><font color="white"></font>
+
+835
+01:06:22,520 --> 01:06:23,604
+<font color="white">The bathroom.</font><font color="white"></font>
+
+836
+01:06:39,787 --> 01:06:41,664
+<font color="white">"My dearly beloved,</font><font color="white"></font>
+
+837
+01:06:42,999 --> 01:06:46,377
+<font color="white">if you were to read this someday…</font><font color="white"></font>
+
+838
+01:06:49,005 --> 01:06:51,882
+<font color="white">may you come back to my side."</font><font color="white"></font>
+
+839
+01:07:41,474 --> 01:07:42,683
+<font color="white"><i>I'll show you.</i></font><font color="white"></font>
+
+840
+01:07:43,225 --> 01:07:44,060
+<font color="white"><i>Open up.</i></font><font color="white"></font>
+
+841
+01:07:57,490 --> 01:07:58,365
+<font color="white"><i>What if…</i></font><font color="white"></font>
+
+842
+01:07:59,700 --> 01:08:01,744
+<font color="white">I want to come back but can't?</font><font color="white"></font>
+
+843
+01:08:03,079 --> 01:08:03,996
+<font color="white">In that case,</font><font color="white"></font>
+
+844
+01:08:05,289 --> 01:08:06,540
+<font color="white">I will find you.</font><font color="white"></font>
+
+845
+01:08:09,502 --> 01:08:10,544
+<font color="white"><i>I hope…</i></font><font color="white"></font>
+
+846
+01:08:13,130 --> 01:08:15,299
+<font color="white"><i>that wasn't our last day together.</i></font><font color="white"></font>
+
+847
+01:08:34,318 --> 01:08:36,278
+<font color="white">ONE MONTH LATER</font><font color="white"></font>
+
+848
+01:08:50,626 --> 01:08:52,253
+<font color="white">Oh, Chef Yeon.</font><font color="white"></font>
+
+849
+01:08:52,336 --> 01:08:53,254
+<font color="white">Hey.</font><font color="white"></font>
+
+850
+01:08:54,255 --> 01:08:56,257
+<font color="white">You look well.</font><font color="white"></font>
+
+851
+01:08:57,675 --> 01:08:59,343
+<font color="white">Were you surprised to hear from me?</font><font color="white"></font>
+
+852
+01:09:00,136 --> 01:09:01,887
+<font color="white">I guess a little bit.</font><font color="white"></font>
+
+853
+01:09:02,429 --> 01:09:03,430
+<font color="white">What's up?</font><font color="white"></font>
+
+854
+01:09:03,514 --> 01:09:05,141
+<font color="white">Nothing's up. It's just…</font><font color="white"></font>
+
+855
+01:09:06,058 --> 01:09:08,102
+<font color="white">-Let's do business together.</font><font color="white">
+<font color="white">-What?</font><font color="white"></font></font>
+
+856
+01:09:08,686 --> 01:09:10,688
+<font color="white">Michelin has begun their selection process</font><font color="white">
+<font color="white">here in Korea.</font><font color="white"></font></font>
+
+857
+01:09:13,399 --> 01:09:16,694
+<font color="white">I'm sorry, but I'm not exactly</font><font color="white">
+<font color="white">thinking about working right now.</font><font color="white"></font></font>
+
+858
+01:09:17,278 --> 01:09:19,530
+<font color="white">If you can't work full-time,</font><font color="white">
+<font color="white">then just one month.</font><font color="white"></font></font>
+
+859
+01:09:20,114 --> 01:09:22,158
+<font color="white">Just until we find a decent chef.</font><font color="white"></font>
+
+860
+01:09:23,200 --> 01:09:25,578
+<font color="white">If we don't receive</font><font color="white">
+<font color="white">a Michelin star again this time,</font><font color="white"></font></font>
+
+861
+01:09:26,912 --> 01:09:28,455
+<font color="white">the hotel will shut down the restaurant.</font><font color="white"></font>
+
+862
+01:09:30,499 --> 01:09:32,585
+<font color="white">Please, Ji-young.</font><font color="white"></font>
+
+863
+01:09:34,837 --> 01:09:35,838
+<font color="white">Can I see the kitchen?</font><font color="white"></font>
+
+864
+01:09:35,921 --> 01:09:36,881
+<font color="white">Come this way.</font><font color="white"></font>
+
+865
+01:09:59,445 --> 01:10:00,529
+<font color="white"><i>Might as well.</i></font><font color="white"></font>
+
+866
+01:10:01,572 --> 01:10:02,448
+<font color="white">I'll do it.</font><font color="white"></font>
+
+867
+01:10:02,531 --> 01:10:03,657
+<font color="white">Chef Yeon.</font><font color="white"></font>
+
+868
+01:10:06,827 --> 01:10:10,331
+<font color="white">May I taste the dessert?</font><font color="white"></font>
+
+869
+01:10:30,851 --> 01:10:32,978
+<font color="white">It's just for a month though.</font><font color="white"></font>
+
+870
+01:10:33,604 --> 01:10:34,605
+<font color="white">Okay.</font><font color="white"></font>
+
+871
+01:10:34,688 --> 01:10:37,608
+<font color="white">And if you want a Michelin star,</font><font color="white"></font>
+
+872
+01:10:37,691 --> 01:10:39,818
+<font color="white">this menu won't cut it.</font><font color="white"></font>
+
+873
+01:10:39,902 --> 01:10:41,862
+<font color="white">I'll try developing a new one.</font><font color="white"></font>
+
+874
+01:10:41,946 --> 01:10:43,572
+<font color="white">The dish you won during the competition?</font><font color="white"></font>
+
+875
+01:10:44,156 --> 01:10:44,990
+<font color="white">No.</font><font color="white"></font>
+
+876
+01:10:45,532 --> 01:10:49,787
+<font color="white">Fine dining that incorporates</font><font color="white">
+<font color="white">Joseon royal cuisine.</font><font color="white"></font></font>
+
+877
+01:10:50,287 --> 01:10:51,622
+<font color="white">You know how to cook royal cuisine?</font><font color="white"></font>
+
+878
+01:10:55,501 --> 01:10:59,964
+<font color="white">This is Yeon Ji-young,</font><font color="white">
+<font color="white">Enfin's new head chef.</font><font color="white"></font></font>
+
+879
+01:11:00,047 --> 01:11:02,174
+<font color="white">-Hello, Chef.</font><font color="white">
+<font color="white">-Hello, Chef.</font><font color="white"></font></font>
+
+880
+01:11:02,258 --> 01:11:03,092
+<font color="white">No way.</font><font color="white"></font>
+
+881
+01:11:03,175 --> 01:11:04,593
+<font color="white">Cook Eom!</font><font color="white"></font>
+
+882
+01:11:06,095 --> 01:11:07,137
+<font color="white">Cook Maeng!</font><font color="white"></font>
+
+883
+01:11:07,221 --> 01:11:08,389
+<font color="white">Cook Sim!</font><font color="white"></font>
+
+884
+01:11:09,473 --> 01:11:10,557
+<font color="white">Cook Min!</font><font color="white"></font>
+
+885
+01:11:11,558 --> 01:11:12,893
+<font color="white">Gil-geum!</font><font color="white"></font>
+
+886
+01:11:13,644 --> 01:11:14,645
+<font color="white">Sorry?</font><font color="white"></font>
+
+887
+01:11:14,728 --> 01:11:16,438
+<font color="white">My name is Sun-geum.</font><font color="white"></font>
+
+888
+01:11:16,981 --> 01:11:17,982
+<font color="white">What?</font><font color="white"></font>
+
+889
+01:11:19,066 --> 01:11:20,067
+<font color="white">SEO SUN-GEUM</font><font color="white"></font>
+
+890
+01:11:20,776 --> 01:11:21,902
+<font color="white"><i>This is unbelievable.</i></font><font color="white"></font>
+
+891
+01:11:21,986 --> 01:11:23,529
+<font color="white"><i>How can they look so alike?</i></font><font color="white"></font>
+
+892
+01:11:24,321 --> 01:11:25,698
+<font color="white"><i>Are they their descendants?</i></font><font color="white"></font>
+
+893
+01:11:25,781 --> 01:11:27,866
+<font color="white"><i>They look too much alike</i></font><font color="white">
+<font color="white"><i>for it to be a coincidence.</i></font></font><font color="white"></font>
+
+894
+01:11:30,202 --> 01:11:34,248
+<font color="white">I'm Yeon Ji-young, and I'll be overseeing</font><font color="white">
+<font color="white">the kitchen at Enfin.</font><font color="white"></font></font>
+
+895
+01:11:34,331 --> 01:11:35,833
+<font color="white">I hope we get along.</font><font color="white"></font>
+
+896
+01:11:35,916 --> 01:11:37,501
+<font color="white">La Poêle d'Or.</font><font color="white"></font>
+
+897
+01:11:37,584 --> 01:11:39,169
+<font color="white">-Oh, the winner?</font><font color="white">
+<font color="white">-For real?</font><font color="white"></font></font>
+
+898
+01:11:39,253 --> 01:11:41,338
+<font color="white">-Oh, the--</font><font color="white">
+<font color="white">-That's enough.</font><font color="white"></font></font>
+
+899
+01:11:41,964 --> 01:11:45,801
+<font color="white">We're going to develop a new menu</font><font color="white">
+<font color="white">for the upcoming Michelin evaluation.</font><font color="white"></font></font>
+
+900
+01:11:45,884 --> 01:11:46,885
+<font color="white">And…</font><font color="white"></font>
+
+901
+01:11:48,095 --> 01:11:51,223
+<font color="white">I plan on creating a dining course</font><font color="white">
+<font color="white">inspired by the royal kitchen</font><font color="white"></font></font>
+
+902
+01:11:51,307 --> 01:11:55,769
+<font color="white">that was in charge of serving meals</font><font color="white">
+<font color="white">to the kings of the Joseon Dynasty.</font><font color="white"></font></font>
+
+903
+01:11:55,853 --> 01:11:57,313
+<font color="white">I have a feeling</font><font color="white"></font>
+
+904
+01:11:57,855 --> 01:11:59,815
+<font color="white">we'll do great as a team.</font><font color="white"></font>
+
+905
+01:11:59,898 --> 01:12:02,693
+<font color="white">-I look forward to working with you.</font><font color="white">
+<font color="white">-I look forward to working with you.</font><font color="white"></font></font>
+
+906
+01:12:05,946 --> 01:12:09,241
+<font color="white"><i>Just like that,</i></font><font color="white">
+<font color="white"><i>I returned to the life I used to live.</i></font></font><font color="white"></font>
+
+907
+01:12:10,117 --> 01:12:10,993
+<font color="white"><i>But</i></font><font color="white"></font>
+
+908
+01:12:11,618 --> 01:12:13,287
+<font color="white"><i>my heart and my time</i></font><font color="white"></font>
+
+909
+01:12:13,370 --> 01:12:15,622
+<font color="white"><i>remained in the Joseon royal kitchen.</i></font><font color="white"></font>
+
+910
+01:12:16,290 --> 01:12:20,210
+<font color="white"><i>I took the royal cuisine I'd come across</i></font><font color="white">
+<font color="white"><i>as the chief royal cook</i></font></font><font color="white"></font>
+
+911
+01:12:20,294 --> 01:12:23,422
+<font color="white"><i>and the dishes His Majesty</i></font><font color="white">
+<font color="white"><i>had recorded in </i></font></font><font color="white"><font color="white">Mangunrok</font><font color="white"></font></font>
+
+912
+01:12:23,505 --> 01:12:25,549
+<font color="white"><i>to create a new menu.</i></font><font color="white"></font>
+
+913
+01:12:26,425 --> 01:12:29,011
+<font color="white"><i>I applied the techniques</i></font><font color="white">
+<font color="white"><i>I'd learned in Paris</i></font></font><font color="white"></font>
+
+914
+01:12:29,094 --> 01:12:31,388
+<font color="white"><i>toward developing a royal dining course.</i></font><font color="white"></font>
+
+915
+01:12:35,684 --> 01:12:36,852
+<font color="white"><i>And I named it</i></font><font color="white"></font>
+
+916
+01:12:36,935 --> 01:12:39,313
+<font color="white"><i>the Chief Royal Cook's Dining Course.</i></font><font color="white"></font>
+
+917
+01:12:56,580 --> 01:12:58,332
+<font color="white">Chef Yeon, take a look at this.</font><font color="white"></font>
+
+918
+01:12:59,750 --> 01:13:01,251
+<font color="white">NATURE-INFUSED MODERN ROYAL KOREAN CUISINE</font><font color="white">
+<font color="white">CHIEF ROYAL COOK'S COURSE HIGHLY PRAISED!</font><font color="white"></font></font>
+
+919
+01:13:01,335 --> 01:13:02,419
+<font color="white">Highly praised?</font><font color="white"></font>
+
+920
+01:13:02,961 --> 01:13:03,879
+<font color="white">Chef!</font><font color="white"></font>
+
+921
+01:13:06,006 --> 01:13:07,132
+<font color="white">Congratulations!</font><font color="white"></font>
+
+922
+01:13:08,425 --> 01:13:10,969
+<font color="white">-She's awesome.</font><font color="white">
+<font color="white">-Congratulations, Chief Royal Cook!</font><font color="white"></font></font>
+
+923
+01:13:11,053 --> 01:13:12,221
+<font color="white">Three Chief Royal Cook courses.</font><font color="white"></font>
+
+924
+01:13:12,304 --> 01:13:13,806
+<font color="white">Prepare your dishes, everyone.</font><font color="white"></font>
+
+925
+01:13:13,889 --> 01:13:15,224
+<font color="white">-Yes, Chef!</font><font color="white">
+<font color="white">-Yes, Chef!</font><font color="white"></font></font>
+
+926
+01:13:24,858 --> 01:13:26,985
+<font color="white">Good evening, sir.</font><font color="white">
+<font color="white">Did you make a reservation?</font><font color="white"></font></font>
+
+927
+01:13:27,069 --> 01:13:29,238
+<font color="white">A table at 7 p.m. for Steve Im.</font><font color="white"></font>
+
+928
+01:13:29,863 --> 01:13:32,616
+<font color="white">Great, thank you. Please follow me.</font><font color="white"></font>
+
+929
+01:13:48,173 --> 01:13:50,926
+<font color="white">I heard there's a new menu here.</font><font color="white"></font>
+
+930
+01:13:51,009 --> 01:13:52,261
+<font color="white">CHIEF ROYAL COOK</font><font color="white"></font>
+
+931
+01:13:52,344 --> 01:13:54,179
+<font color="white">Modern Korean cuisine, Chief Royal Cook.</font><font color="white"></font>
+
+932
+01:13:54,847 --> 01:13:55,722
+<font color="white">Yes, sir.</font><font color="white"></font>
+
+933
+01:13:55,806 --> 01:13:57,933
+<font color="white">We've reinterpreted dishes</font><font color="white">
+<font color="white">that were served to the king</font><font color="white"></font></font>
+
+934
+01:13:58,016 --> 01:13:59,726
+<font color="white">as a modern course meal.</font><font color="white"></font>
+
+935
+01:13:59,810 --> 01:14:01,186
+<font color="white">It's Enfin's signature course.</font><font color="white"></font>
+
+936
+01:14:01,270 --> 01:14:02,396
+<font color="white">I'll order that.</font><font color="white"></font>
+
+937
+01:14:03,272 --> 01:14:05,274
+<font color="white">Can I get two glasses</font><font color="white">
+<font color="white">of mineral water first?</font><font color="white"></font></font>
+
+938
+01:14:06,400 --> 01:14:07,734
+<font color="white">Yes, of course.</font><font color="white"></font>
+
+939
+01:14:10,654 --> 01:14:11,697
+<font color="white">Chef Yeon.</font><font color="white"></font>
+
+940
+01:14:11,780 --> 01:14:13,073
+<font color="white">The Chief Royal Cook course</font><font color="white">
+<font color="white">for table seven.</font><font color="white"></font></font>
+
+941
+01:14:14,533 --> 01:14:15,367
+<font color="white">It's Michelin.</font><font color="white"></font>
+
+942
+01:14:15,451 --> 01:14:18,162
+<font color="white">He asked for two glasses of water</font><font color="white">
+<font color="white">and had two phones.</font><font color="white"></font></font>
+
+943
+01:14:20,539 --> 01:14:22,583
+<font color="white">Just do as you always have, okay?</font><font color="white"></font>
+
+944
+01:14:22,666 --> 01:14:24,251
+<font color="white">-Yes, Chef!</font><font color="white">
+<font color="white">-Yes, Chef!</font><font color="white"></font></font>
+
+945
+01:14:24,334 --> 01:14:25,544
+<font color="white">The consommé looks great.</font><font color="white"></font>
+
+946
+01:14:25,627 --> 01:14:27,212
+<font color="white">-Please plate it up.</font><font color="white">
+<font color="white">-Yes, Chef.</font><font color="white"></font></font>
+
+947
+01:14:28,172 --> 01:14:30,132
+<font color="white">The beef tartare with seaweed</font><font color="white">
+<font color="white">gets soggy easily,</font><font color="white"></font></font>
+
+948
+01:14:30,215 --> 01:14:31,842
+<font color="white">-so make sure to plate it on time.</font><font color="white">
+<font color="white">-Yes, Chef.</font><font color="white"></font></font>
+
+949
+01:14:31,925 --> 01:14:34,052
+<font color="white">-Slice it a bit thinner.</font><font color="white">
+<font color="white">-Yes, Chef.</font><font color="white"></font></font>
+
+950
+01:14:34,136 --> 01:14:36,305
+<font color="white">It's ready to be plated, so Cook Maeng…</font><font color="white"></font>
+
+951
+01:14:36,388 --> 01:14:37,514
+<font color="white">-Excuse me?</font><font color="white">
+<font color="white">-Sorry.</font><font color="white"></font></font>
+
+952
+01:14:38,182 --> 01:14:40,684
+<font color="white">Chef Maeng, please prepare the garnish</font><font color="white">
+<font color="white">for the bourguignon.</font><font color="white"></font></font>
+
+953
+01:14:40,767 --> 01:14:41,727
+<font color="white">Yes, Chef.</font><font color="white"></font>
+
+954
+01:14:50,861 --> 01:14:52,863
+<font color="white">-Dessert for table seven.</font><font color="white">
+<font color="white">-Yes, Chef.</font><font color="white"></font></font>
+
+955
+01:14:54,490 --> 01:14:55,657
+<font color="white">Chef.</font><font color="white"></font>
+
+956
+01:14:55,741 --> 01:14:58,160
+<font color="white">The guest at table seven</font><font color="white">
+<font color="white">said it tasted bad.</font><font color="white"></font></font>
+
+957
+01:14:58,243 --> 01:15:01,079
+<font color="white">He says the meat is dry</font><font color="white">
+<font color="white">and wants it remade.</font><font color="white"></font></font>
+
+958
+01:15:01,663 --> 01:15:03,999
+<font color="white">What? He didn't even touch the food.</font><font color="white"></font>
+
+959
+01:15:05,709 --> 01:15:06,877
+<font color="white">I'll serve him.</font><font color="white"></font>
+
+960
+01:15:11,965 --> 01:15:14,009
+<font color="white">It has a great finish.</font><font color="white"></font>
+
+961
+01:15:16,845 --> 01:15:17,930
+<font color="white">Hello.</font><font color="white"></font>
+
+962
+01:15:18,013 --> 01:15:20,432
+<font color="white">I'm Yeon Ji-young, the head chef at Enfin.</font><font color="white"></font>
+
+963
+01:15:22,476 --> 01:15:24,937
+<font color="white"><i>He looks exactly like Im Song-jae.</i></font><font color="white"></font>
+
+964
+01:15:25,020 --> 01:15:26,605
+<font color="white">And why are you here?</font><font color="white"></font>
+
+965
+01:15:27,856 --> 01:15:29,441
+<font color="white"><i>He's nitpicking here too?</i></font><font color="white"></font>
+
+966
+01:15:29,525 --> 01:15:31,109
+<font color="white">Well…</font><font color="white"></font>
+
+967
+01:15:31,193 --> 01:15:32,903
+<font color="white">You asked us to remake the short ribs</font><font color="white"></font>
+
+968
+01:15:32,986 --> 01:15:35,280
+<font color="white">braised in wild grape rice wine</font><font color="white">
+<font color="white">and </font><font color="white"></font><font color="white"><i>ogolgye samgyetang</i></font></font><font color="white"><font color="white">.</font><font color="white"></font></font>
+
+969
+01:15:35,364 --> 01:15:38,242
+<font color="white">Is there a problem with the food?</font><font color="white"></font>
+
+970
+01:15:38,742 --> 01:15:41,203
+<font color="white">I see you didn't understand</font><font color="white">
+<font color="white">because I was being indirect.</font><font color="white"></font></font>
+
+971
+01:15:41,745 --> 01:15:43,580
+<font color="white">You called it modern cuisine</font><font color="white">
+<font color="white">that holds the essence of nature.</font><font color="white"></font></font>
+
+972
+01:15:43,664 --> 01:15:45,624
+<font color="white">I couldn't feel the nature you spoke of.</font><font color="white"></font>
+
+973
+01:15:46,625 --> 01:15:48,252
+<font color="white"><i>He's nitpicking over nothing.</i></font><font color="white"></font>
+
+974
+01:15:48,835 --> 01:15:52,130
+<font color="white">They say it's impossible</font><font color="white">
+<font color="white">to stop a human from lying.</font><font color="white"></font></font>
+
+975
+01:15:53,549 --> 01:15:56,760
+<font color="white">You didn't even touch the food.</font><font color="white"></font>
+
+976
+01:15:56,843 --> 01:15:59,596
+<font color="white">Are you saying I'm lying</font><font color="white">
+<font color="white">without tasting anything?</font><font color="white"></font></font>
+
+977
+01:15:59,680 --> 01:16:00,639
+<font color="white">I have to say,</font><font color="white"></font>
+
+978
+01:16:00,722 --> 01:16:03,475
+<font color="white">that's quite an impressive way</font><font color="white">
+<font color="white">to avoid evaluation.</font><font color="white"></font></font>
+
+979
+01:16:04,101 --> 01:16:06,478
+<font color="white">You shouldn't cook if you lack the skill.</font><font color="white"></font>
+
+980
+01:16:06,562 --> 01:16:08,105
+<font color="white">Are you even with Michelin?</font><font color="white"></font>
+
+981
+01:16:08,689 --> 01:16:11,149
+<font color="white">How can someone like you be a judge?</font><font color="white"></font>
+
+982
+01:16:11,233 --> 01:16:12,150
+<font color="white">What did you say?</font><font color="white"></font>
+
+983
+01:16:12,234 --> 01:16:14,027
+<font color="white">You're crossing the line.</font><font color="white"></font>
+
+984
+01:16:14,111 --> 01:16:16,905
+<font color="white">How can someone like you be a chef?</font><font color="white"></font>
+
+985
+01:16:16,989 --> 01:16:20,158
+<font color="white">You know what?</font><font color="white">
+<font color="white">I'll give you a proper evaluation today.</font><font color="white"></font></font>
+
+986
+01:16:20,742 --> 01:16:22,035
+<font color="white">Blame your cooking.</font><font color="white"></font>
+
+987
+01:16:22,119 --> 01:16:23,078
+<font color="white">What?</font><font color="white"></font>
+
+988
+01:16:23,620 --> 01:16:25,163
+<font color="white">If what you say is true…</font><font color="white"></font>
+
+989
+01:16:30,168 --> 01:16:31,587
+<font color="white">I will try it myself.</font><font color="white"></font>
+
+990
+01:16:48,145 --> 01:16:49,062
+<font color="white">Who are you?</font><font color="white"></font>
+
+991
+01:16:50,355 --> 01:16:52,316
+<font color="white">What? "You"?</font><font color="white"></font>
+
+992
+01:16:53,275 --> 01:16:56,320
+<font color="white">Do you wish to be struck down</font><font color="white">
+<font color="white">with a sword?</font><font color="white"></font></font>
+
+993
+01:16:56,903 --> 01:16:57,738
+<font color="white">A sword?</font><font color="white"></font>
+
+994
+01:16:58,322 --> 01:17:00,824
+<font color="white">Is he crazy? Why does he talk like that?</font><font color="white"></font>
+
+995
+01:17:03,452 --> 01:17:04,661
+<font color="white">-What?</font><font color="white">
+<font color="white">-Sir.</font><font color="white"></font></font>
+
+996
+01:17:04,745 --> 01:17:07,331
+<font color="white">Let me take you to our suite.</font><font color="white"></font>
+
+997
+01:17:07,414 --> 01:17:08,415
+<font color="white">Let go of me.</font><font color="white"></font>
+
+998
+01:17:08,498 --> 01:17:09,499
+<font color="white">Consider this your lucky day!</font><font color="white"></font>
+
+999
+01:17:09,583 --> 01:17:11,501
+<font color="white">-How dare you!</font><font color="white">
+<font color="white">-Come with me.</font><font color="white"></font></font>
+
+1000
+01:17:11,585 --> 01:17:12,878
+<font color="white">-A suite?</font><font color="white">
+<font color="white">-Yes.</font><font color="white"></font></font>
+
+1001
+01:17:17,215 --> 01:17:18,091
+<font color="white">Your Majesty.</font><font color="white"></font>
+
+1002
+01:17:24,181 --> 01:17:25,140
+<font color="white">Is it…</font><font color="white"></font>
+
+1003
+01:17:26,433 --> 01:17:27,517
+<font color="white">really you?</font><font color="white"></font>
+
+1004
+01:17:27,601 --> 01:17:29,519
+<font color="white">I came to keep my promise.</font><font color="white"></font>
+
+1005
+01:17:29,603 --> 01:17:31,897
+<font color="white">My promise to find you.</font><font color="white"></font>
+
+1006
+01:17:38,570 --> 01:17:39,988
+<font color="white">Look at you, acting all cool.</font><font color="white"></font>
+
+1007
+01:17:42,282 --> 01:17:43,575
+<font color="white">What about your </font><font color="white"><font color="white"><i>seoksura, </i></font></font><font color="white"><font color="white">evening meal?</font><font color="white"></font></font>
+
+1008
+01:17:44,201 --> 01:17:46,453
+<font color="white">How could I enjoy it without you?</font><font color="white"></font>
+
+1009
+01:17:47,120 --> 01:17:48,664
+<font color="white">Come and taste it.</font><font color="white"></font>
+
+1010
+01:19:08,410 --> 01:19:12,497
+<font color="white">EPILOGUE</font><font color="white"></font>
+
+1011
+01:19:33,310 --> 01:19:34,811
+<font color="white">-Hey.</font><font color="white">
+<font color="white"><i>-Chef Yeon.</i></font></font><font color="white"></font>
+
+1012
+01:19:34,895 --> 01:19:37,564
+<font color="white">The Michelin guy really was a fraud.</font><font color="white"></font>
+
+1013
+01:19:37,647 --> 01:19:39,941
+<font color="white">-What?</font><font color="white">
+<font color="white"><i>-I called the police, and they took him.</i></font></font><font color="white"></font>
+
+1014
+01:19:40,025 --> 01:19:41,318
+<font color="white">I knew it.</font><font color="white"></font>
+
+1015
+01:19:41,401 --> 01:19:43,069
+<font color="white">What a jerk.</font><font color="white"></font>
+
+1016
+01:19:43,153 --> 01:19:45,530
+<font color="white">He deserves to pay</font><font color="white">
+<font color="white">for messing around with food.</font><font color="white"></font></font>
+
+1017
+01:19:45,614 --> 01:19:46,656
+<font color="white">Cook Yeon.</font><font color="white"></font>
+
+1018
+01:19:47,240 --> 01:19:48,325
+<font color="white">I'm coming.</font><font color="white"></font>
+
+1019
+01:19:49,618 --> 01:19:51,286
+<font color="white">All right, I'll see you tomorrow.</font><font color="white"></font>
+
+1020
+01:19:52,788 --> 01:19:54,915
+<font color="white">Thank you for cooking.</font><font color="white"></font>
+
+1021
+01:19:56,666 --> 01:19:59,085
+<font color="white">My goodness, what's with all this mess?</font><font color="white"></font>
+
+1022
+01:20:00,045 --> 01:20:01,296
+<font color="white">Come and sit down.</font><font color="white"></font>
+
+1023
+01:20:07,803 --> 01:20:09,846
+<font color="white">It's just bibimbap.</font><font color="white"></font>
+
+1024
+01:20:10,472 --> 01:20:11,431
+<font color="white">"Just"?</font><font color="white"></font>
+
+1025
+01:20:12,557 --> 01:20:14,226
+<font color="white">It is a royal bibinbap</font><font color="white"></font>
+
+1026
+01:20:14,309 --> 01:20:16,603
+<font color="white">that I, the king of Joseon,</font><font color="white">
+<font color="white">made for the first time.</font><font color="white"></font></font>
+
+1027
+01:20:16,686 --> 01:20:17,854
+<font color="white">It is called </font><font color="white"><font color="white"><i>hwanseban</i></font></font><font color="white"><font color="white">.</font><font color="white"></font></font>
+
+1028
+01:20:17,938 --> 01:20:18,772
+<font color="white">Right.</font><font color="white"></font>
+
+1029
+01:20:18,855 --> 01:20:20,524
+<font color="white">Do not eat if you do not want to.</font><font color="white"></font>
+
+1030
+01:20:20,607 --> 01:20:22,567
+<font color="white">No. I will eat it.</font><font color="white"></font>
+
+1031
+01:20:23,819 --> 01:20:25,028
+<font color="white">Thank you.</font><font color="white"></font>
+
+1032
+01:20:25,612 --> 01:20:26,613
+<font color="white">Then…</font><font color="white"></font>
+
+1033
+01:20:29,741 --> 01:20:31,493
+<font color="white">Open up.</font><font color="white"></font>
+
+1034
+01:20:37,791 --> 01:20:38,667
+<font color="white">Does it</font><font color="white"></font>
+
+1035
+01:20:39,626 --> 01:20:40,460
+<font color="white">taste good?</font><font color="white"></font>
+
+1036
+01:20:41,294 --> 01:20:43,505
+<font color="white">It needs some brown butter.</font><font color="white"></font>
+
+1037
+01:20:43,588 --> 01:20:45,549
+<font color="white"><i>"Blown batter"?</i></font><font color="white"></font>
+
+1038
+01:20:45,632 --> 01:20:47,676
+<font color="white"><i>This is called beurre noisette.</i></font><font color="white"></font>
+
+1039
+01:20:47,759 --> 01:20:49,719
+<font color="white"><i>You melt butter as if you're burning it.</i></font><font color="white"></font>
+
+1040
+01:20:49,803 --> 01:20:51,888
+<font color="white"><i>This is such a fascinating brazier.</i></font><font color="white"></font>
+
+1041
+01:20:51,972 --> 01:20:54,224
+<font color="white"><i>Shouldn't you change the way you talk?</i></font><font color="white"></font>
+
+1042
+01:20:54,850 --> 01:20:56,142
+<font color="white"><i>How should I do that?</i></font><font color="white"></font>
+
+1043
+01:20:57,894 --> 01:20:59,396
+<font color="white"><i>It's hard to believe,</i></font><font color="white"></font>
+
+1044
+01:20:59,479 --> 01:21:01,982
+<font color="white"><i>but he's from the 1500s.</i></font><font color="white"></font>
+
+1045
+01:21:02,858 --> 01:21:05,235
+<font color="white"><i>By the way, how did you find me?</i></font><font color="white"></font>
+
+1046
+01:21:06,444 --> 01:21:07,654
+<font color="white"><i>Well…</i></font><font color="white"></font>
+
+1047
+01:21:07,737 --> 01:21:09,072
+<font color="white"><i>How did he get here?</i></font><font color="white"></font>
+
+1048
+01:21:09,155 --> 01:21:10,448
+<font color="white"><i>That is a secret.</i></font><font color="white"></font>
+
+1049
+01:21:10,949 --> 01:21:12,325
+<font color="white"><i>That's not important.</i></font><font color="white"></font>
+
+1050
+01:21:12,826 --> 01:21:15,412
+<font color="white"><i>Because we're together again.</i></font><font color="white"></font>
+
+1051
+01:21:33,513 --> 01:21:36,433
+<font color="white">BON APPÉTIT, YOUR MAJESTY</font><font color="white"></font>
+
+1052
+01:22:42,040 --> 01:22:47,045
+{\an8}<font color="white">Subtitle translation by: Jennifer Jean Lim</font><font color="white"></font>
+
